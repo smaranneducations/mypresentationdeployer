@@ -1,0 +1,3 @@
+HASTY GENERALIZATION — Drawing broad conclusions from limited examples.
+
+One bad hire from a certain school, and "we're never hiring from there again." One bad experience with a brand, and "they're all terrible." We take a tiny sample and treat it as the whole picture. Anecdotes feel real. Data feels abstract. So we generalize from the one story we know. It shapes hiring, buying, and who we trust. It's the engine of stereotypes. Spot it: When a sweeping claim is backed by one or two examples. Ask: How many cases would we need to see before this conclusion is fair? Usually more than we have. Takeaway: We do this constantly. Your sample size is probably too small. The world is bigger than your last three data points.

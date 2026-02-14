@@ -1,0 +1,4 @@
+The Law of Triviality (Bikeshedding) — C. Northcote Parkinson, 1957.
+A committee will spend more time debating the color of a bike shed than the design of a nuclear reactor. Why? Everyone can have an opinion on paint colors. Few can contribute to reactor design. The simpler the topic, the more people weigh in. The more complex, the fewer speak up — even if the stakes are infinitely higher.
+AI connection: AI strategy meetings are bikeshedding factories. Teams spend hours debating which chatbot name to use while spending 10 minutes on data governance. The trivial feels accessible; the critical feels intimidating.
+Takeaway: When a discussion gets more heated about a minor detail than a major one — that's bikeshedding. Name it. Redirect. The amount of debate should be proportional to the actual impact of the decision.

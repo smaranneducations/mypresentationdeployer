@@ -1,0 +1,134 @@
+{
+  "theme": "philosophy",
+  "design": {
+    "color_bg_primary": "#080508",
+    "color_accent_1": "#BB88FF",
+    "color_accent_2": "#FFD700",
+    "color_accent_3": "#DDDDFF",
+    "color_accent_4": "#8866CC",
+    "gradients": [
+      "linear-gradient(135deg, #0a0510 0%, #15101e 100%)",
+      "linear-gradient(135deg, #080410 0%, #14101e 50%, #0e0a18 100%)",
+      "linear-gradient(135deg, #0a060e 0%, #15101c 100%)",
+      "linear-gradient(135deg, #0c0812 0%, #1a1225 100%)"
+    ],
+    "shape_types": [
+      "circle",
+      "triangle",
+      "circle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.2,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      80,
+      130
+    ],
+    "shape_animations": [
+      "float",
+      "float",
+      "float"
+    ],
+    "shape_anim_speed": [
+      5.0,
+      6.0,
+      7.0
+    ],
+    "text_entry_animations": [
+      "slideFromTop",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 1.0,
+    "font_weight_title": 800,
+    "font_weight_body": 500,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.7,
+    "progress_bar_color": "#BB88FF",
+    "overall_intensity": "contemplative"
+  },
+  "duration_seconds": 91,
+  "slide_count": 9,
+  "presentation": {
+    "presentation_title": "The Autonomy Paradox",
+    "total_duration_seconds": 91,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The Autonomy Paradox",
+        "subtitle": "People say they want freedom and autonomy at work. But when they get it, many freeze. No...",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "You can use AI to do anything.",
+        "body_text": "Infinite capability with no constraints leads to paralysis, not productivity.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "PEOPLE SAY THEY WANT",
+        "big_text": "freedom and autonomy at",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "But when they get it, many freeze",
+          "No structure means no guardrails",
+          "No manager oversight means no validation",
+          "Complete autonomy requires complete self-direction — and most people haven't been trained",
+          "The freedom they craved becomes the void they can't fill"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Does This Break Your Brain?",
+        "big_text": "THINK.",
+        "body_text": "The truth is the opposite of what you'd expect.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "AI connection: AI tools are creating this paradox for knowledge workers right now.",
+        "body_text": "\"You can use AI to do anything.\" Cool — but what should I do?",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "INFINITE CAPABILITY WITH NO",
+        "body_text": "Infinite capability with no constraints leads to paralysis, not productivity.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "AI connection: AI tools are creating this paradox for knowledge workers right now.",
+        "body_text": "\"You can use AI to do anything.\" Cool — but what should I do?",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE AUTONOMY PARADOX",
+        "follow_up_texts": [
+          "Freedom without structure isn't freedom — it's chaos. The most productive people don't work without constraints. They cr",
+          "Takeaway: Freedom without structure isn't freedom — it's chaos.",
+          "The most productive people don't work without constraints."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

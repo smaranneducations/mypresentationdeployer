@@ -1,0 +1,4 @@
+The Productivity Paradox — Robert Solow, 1987.
+"You can see the computer age everywhere except in the productivity statistics." Despite massive technology investment, productivity growth often stalls. More tools, more software, more AI — yet people aren't meaningfully more productive. Why? Because technology creates new tasks, new meetings about technology, new training, new compliance.
+AI connection: We're living this paradox RIGHT NOW with AI. Companies adopt AI tools and then create AI committees, AI training programs, AI governance boards, and AI strategy consultants. The overhead of adopting AI may cancel out its gains.
+Takeaway: Technology doesn't automatically make you more productive. It makes you capable of more — which is different. Without saying no to new demands, every productivity tool just raises the bar.

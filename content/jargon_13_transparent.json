@@ -1,0 +1,152 @@
+{
+  "theme": "career",
+  "design": {
+    "color_bg_primary": "#0a080c",
+    "color_accent_1": "#5599FF",
+    "color_accent_2": "#FF8844",
+    "color_accent_3": "#DDDDDD",
+    "color_accent_4": "#44BBAA",
+    "gradients": [
+      "linear-gradient(135deg, #0a0e18 0%, #151e30 100%)",
+      "linear-gradient(135deg, #080a14 0%, #122030 50%, #0e1825 100%)",
+      "linear-gradient(135deg, #0a0c16 0%, #151c2e 100%)",
+      "linear-gradient(135deg, #0c1020 0%, #1a2540 100%)"
+    ],
+    "shape_types": [
+      "square",
+      "triangle",
+      "square"
+    ],
+    "shape_count_per_slide": 2,
+    "shape_opacity": 0.25,
+    "shape_border_width": 4,
+    "shape_size_range": [
+      60,
+      100
+    ],
+    "shape_animations": [
+      "rotate",
+      "bounce"
+    ],
+    "shape_anim_speed": [
+      4.0,
+      3.0
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromRight",
+      "slideFromLeft",
+      "slideFromBottom"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 0.6,
+    "font_weight_title": 900,
+    "font_weight_body": 600,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.4,
+    "progress_bar_color": "#5599FF",
+    "overall_intensity": "energetic"
+  },
+  "duration_seconds": 117,
+  "slide_count": 12,
+  "presentation": {
+    "presentation_title": "I want to be transparent",
+    "total_duration_seconds": 117,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "I want to be transparent",
+        "subtitle": "What people think: \"They're about to share something honest and direct.\"\nWhat it really means:...",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "I want to be transparent",
+        "body_text": "Sometimes it's genuine; often it's damage control with a virtue signal.\" Why it matters: \"Transparent\" primes you to accept what comes next as truth.",
+        "duration": 8
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "WHAT PEOPLE THINK: \"THEY'RE",
+        "big_text": "about to share something",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "Sometimes it's genuine; often it's damage control with a virtue signal.\" Why",
+          "But transparency is selective—they're choosing what to reveal",
+          "The phrase doesn't mean \"I'm telling you everything.\" Takeaway: When someone says"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "What Does It Really Mean?",
+        "big_text": "DECODE.",
+        "body_text": "The words people use reveal what they really mean.",
+        "duration": 9
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "SOMETIMES IT'S GENUINE; OFTEN",
+        "big_text": "it's damage control with",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "But transparency is selective—they're choosing what to reveal.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "Here Is The Point",
+        "emphasis_text": "THE PHRASE DOESN'T MEAN",
+        "body_text": "The phrase doesn't mean \"I'm telling you everything.\" Takeaway: When someone says \"I want to be transparent,\" pay attention to what follows—and what t",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Principle",
+        "quote_text": "What people think: \"They're about to share something honest and direct.\" What it really means: \"I'm about to give you bad news, a boundary, or a 'no'—",
+        "body_text": "Think about it.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "SOMETIMES IT'S GENUINE; OFTEN",
+        "big_text": "it's damage control with",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "But transparency is selective—they're choosing what to reveal.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "I WANT TO BE TRANSPARENT",
+        "follow_up_texts": [
+          "The phrase doesn't mean \"I'm telling you everything.\"\nTakeaway: When someone says \"I want to be transparent,\" pay attent",
+          "But transparency is selective—they're choosing what to reveal.",
+          "Transparency is a performance; the real skill is hearing what's between the lines."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

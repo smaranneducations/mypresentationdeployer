@@ -1,0 +1,4 @@
+The Abilene Paradox — Jerry Harvey, 1974.
+A family agrees to drive to Abilene for dinner. When they get back, exhausted and miserable, they discover nobody actually wanted to go. Each person went along because they assumed everyone else wanted to. A group unanimously agrees to something that no individual member actually wants.
+AI connection: AI in group decision tools amplifies this. When a tool says "team consensus detected," nobody challenges it — even if privately everyone disagrees. The algorithm's stamp of "agreement" makes dissent feel irrational.
+Takeaway: Before agreeing, ask: "Does anyone actually NOT want to do this?" Silence isn't agreement — it's the Abilene Paradox in action.

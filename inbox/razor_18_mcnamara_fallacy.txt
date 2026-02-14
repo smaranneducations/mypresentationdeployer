@@ -1,0 +1,4 @@
+The McNamara Fallacy — Named after Robert McNamara, Vietnam War.
+Step 1: Measure what's easily measurable. Step 2: Disregard what can't be measured. Step 3: Assume what can't be measured isn't important. Step 4: Assume what can't be measured doesn't exist. McNamara measured body counts and declared the war was being won. Morale, political will, and guerrilla resilience couldn't be quantified — so they were ignored. The war was lost.
+AI connection: AI dashboards are McNamara machines. They measure clicks, time-on-page, and conversion rates. They can't measure trust, brand perception, or customer love. So companies optimize for what the AI can track and ignore what it can't. The measurable eats the meaningful.
+Takeaway: Not everything that counts can be counted. If your strategy is driven entirely by metrics, you're measuring the war, not winning it.

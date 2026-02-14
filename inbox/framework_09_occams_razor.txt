@@ -1,0 +1,5 @@
+Occam's Razor — William of Ockham, 14th century.
+Among competing explanations, prefer the one with the fewest assumptions. Simplicity as a heuristic.
+Excels at cutting through noise and avoiding overfitting to coincidence or conspiracy.
+Weakness: The "simplest" explanation can be wrong; reality is sometimes genuinely complex.
+Use when explanations multiply and evidence is thin. Don't use when complexity is well-documented and necessary.

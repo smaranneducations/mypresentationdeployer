@@ -1,0 +1,3 @@
+FALSE CAUSE (POST HOC) — "A happened before B, so A caused B."
+
+"I wore this shirt and we won. It's lucky." "Sales dropped after we changed the logo. The logo killed sales." Correlation isn't causation. Sequence isn't causation. We're wired to see cause and effect everywhere. Sometimes we're right. Often we're wrong. We blame, credit, and repeat behaviors based on stories we've invented. It drives superstition and bad business decisions alike. Spot it: When the only reason to think A caused B is that A came first. Ask: What's the mechanism? Could something else have caused B? Could it be coincidence? Takeaway: We do this all the time. Just because it happened after doesn't mean it happened because. Check the story before you bet your next move on it.

@@ -1,0 +1,5 @@
+First Principles Thinking — Aristotle (foundation); Elon Musk (modern popularizer).
+Strip a problem down to its fundamental truths, then rebuild up. No "we've always done it this way."
+Excels at breakthrough innovation and cost rethinking when assumptions are the real bottleneck.
+Weakness: Slow and costly when heuristics work fine; you can over-engineer simple decisions.
+Use it when the stakes are high and convention is failing. Skip it for routine execution.

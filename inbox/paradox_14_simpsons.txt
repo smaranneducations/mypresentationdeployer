@@ -1,0 +1,4 @@
+Simpson's Paradox — Edward Simpson, 1951.
+A trend that appears in several groups of data reverses when the groups are combined. A treatment works better for men AND works better for women — but when you combine the data, it looks worse overall. The numbers literally contradict themselves depending on how you slice them.
+AI connection: AI models trained on aggregated data can produce recommendations that are wrong for every subgroup individually. The model sees a "trend" that exists only in the combined data — not in reality. It's one reason AI decisions can be systematically biased.
+Takeaway: Aggregated data lies. Whenever someone shows you a combined statistic, ask: does this hold true within each group? If not, the headline number is meaningless.

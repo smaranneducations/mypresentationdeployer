@@ -1,0 +1,139 @@
+{
+  "theme": "business",
+  "design": {
+    "color_bg_primary": "#08080E",
+    "color_accent_1": "#4488FF",
+    "color_accent_2": "#FFD700",
+    "color_accent_3": "#FFFFFF",
+    "color_accent_4": "#88AACC",
+    "gradients": [
+      "linear-gradient(135deg, #0a1020 0%, #152035 100%)",
+      "linear-gradient(135deg, #080e1a 0%, #152540 50%, #101c30 100%)",
+      "linear-gradient(135deg, #0a0f18 0%, #151e2e 100%)",
+      "linear-gradient(135deg, #0c1525 0%, #1a2a48 100%)"
+    ],
+    "shape_types": [
+      "square",
+      "square",
+      "square"
+    ],
+    "shape_count_per_slide": 2,
+    "shape_opacity": 0.2,
+    "shape_border_width": 4,
+    "shape_size_range": [
+      70,
+      100
+    ],
+    "shape_animations": [
+      "rotate",
+      "float"
+    ],
+    "shape_anim_speed": [
+      5.0,
+      6.0
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromLeft",
+      "slideFromBottom"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 0.7,
+    "font_weight_title": 900,
+    "font_weight_body": 600,
+    "letter_spacing": "0.08em",
+    "text_transform": "uppercase",
+    "quote_border_width": 8,
+    "transition_speed": 0.5,
+    "progress_bar_color": "#4488FF",
+    "overall_intensity": "bold"
+  },
+  "duration_seconds": 99,
+  "slide_count": 10,
+  "presentation": {
+    "presentation_title": "Why the Person Who Takes Notes Controls the Narrative",
+    "total_duration_seconds": 99,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "Why the Person Who Takes Notes",
+        "subtitle": "Meeting notes aren't a record — they're an interpretation. The note-taker decides what gets...",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "The group agreed to move forward",
+        "body_text": "Whoever writes the summary writes the history.",
+        "duration": 9
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "MEETING NOTES AREN'T A",
+        "big_text": "record — they're an",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "The note-taker decides what gets documented, what gets summarized, and what gets",
+          "\"The group agreed to move forward\" might mean one person agreed and",
+          "Whoever writes the summary writes the history",
+          "AI connection: AI meeting transcription tools are changing this — but they're",
+          "AI summaries prioritize certain speakers, condense nuance into bullet points, and can"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Did Anyone Tell You This?",
+        "big_text": "NO.",
+        "body_text": "Nobody tells you the real rules. Until now.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "The AI doesn't capture what WASN'T said.",
+        "body_text": "This changes how you see everything.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "THE AI DOESN'T CAPTURE",
+        "body_text": "The AI doesn't capture what WASN'T said.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "The AI doesn't capture what WASN'T said.",
+        "body_text": "Remember this.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "THE NOTE-TAKER DECIDES WHAT",
+        "big_text": "gets documented, what gets",
+        "duration": 9
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "WHY",
+        "follow_up_texts": [
+          "If a decision matters to you, write the summary yourself. Or review the AI notes immediately. The first version to hit i",
+          "Takeaway: If a decision matters to you, write the summary yourself.",
+          "Or review the AI notes immediately."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "theme": "science",
+  "design": {
+    "color_bg_primary": "#060810",
+    "color_accent_1": "#00DDCC",
+    "color_accent_2": "#FFFFFF",
+    "color_accent_3": "#88BBDD",
+    "color_accent_4": "#44DD88",
+    "gradients": [
+      "linear-gradient(135deg, #060a12 0%, #0e1520 100%)",
+      "linear-gradient(135deg, #040810 0%, #0c1520 50%, #081018 100%)",
+      "linear-gradient(135deg, #06080e 0%, #0e121c 100%)",
+      "linear-gradient(135deg, #080c15 0%, #101a28 100%)"
+    ],
+    "shape_types": [
+      "triangle",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.25,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      60,
+      90
+    ],
+    "shape_animations": [
+      "rotate",
+      "rotate",
+      "float"
+    ],
+    "shape_anim_speed": [
+      4.0,
+      5.0,
+      6.0
+    ],
+    "text_entry_animations": [
+      "slideFromTop",
+      "slideFromLeft",
+      "slideFromBottom"
+    ],
+    "text_special_effects": [],
+    "text_anim_speed": 0.7,
+    "font_weight_title": 800,
+    "font_weight_body": 500,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 4,
+    "transition_speed": 0.5,
+    "progress_bar_color": "#00DDCC",
+    "overall_intensity": "precise"
+  },
+  "duration_seconds": 107,
+  "slide_count": 11,
+  "presentation": {
+    "presentation_title": "The IKEA Effect",
+    "total_duration_seconds": 107,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The IKEA Effect",
+        "subtitle": "Norton, Mochon & Ariely, 2012.",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": " A mediocre human-written one feels ",
+        "body_text": "Takeaway: Before defending your work, ask: do I love this because it's good, or because it's mine?",
+        "duration": 8
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "PEOPLE OVERVALUE THINGS THEY",
+        "big_text": "built themselves — even",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "You love that wobbly shelf because YOU assembled it",
+          "The effort creates attachment that has nothing to do with quality",
+          "It's why people defend their own ideas far beyond their merit",
+          "AI connection: Ironically, AI-generated work has the inverse problem: people undervalue it",
+          "A brilliant AI-written report feels \"cheap.\" A mediocre human-written one feels \"authentic.\""
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Why Do You Do This?",
+        "big_text": "WHY?",
+        "body_text": "Your brain has a pattern you've never noticed.",
+        "duration": 9
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "YOU LOVE THAT WOBBLY",
+        "big_text": "shelf because YOU assembled",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "The effort creates attachment that has nothing to do with quality.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "Here Is The Point",
+        "emphasis_text": "IT'S WHY PEOPLE DEFEND",
+        "body_text": "It's why people defend their own ideas far beyond their merit.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Principle",
+        "quote_text": "AI connection: Ironically, AI-generated work has the inverse problem: people undervalue it because they didn't make it.",
+        "body_text": "Think about it.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "A BRILLIANT AI-WRITTEN REPORT",
+        "big_text": "feels \"cheap.\" A mediocre",
+        "duration": 9
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE IKEA EFFECT",
+        "follow_up_texts": [
+          "Before defending your work, ask: do I love this because it's good, or because it's mine? And before dismissing AI output",
+          "Takeaway: Before defending your work, ask: do I love this because it's good, or because it's mine?",
+          "And before dismissing AI output, ask: am I rejecting this because it's bad, or because I didn't make it?"
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

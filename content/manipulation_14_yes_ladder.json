@@ -1,0 +1,148 @@
+{
+  "theme": "politics",
+  "design": {
+    "color_bg_primary": "#0a0505",
+    "color_accent_1": "#FF2244",
+    "color_accent_2": "#FFFFFF",
+    "color_accent_3": "#223388",
+    "color_accent_4": "#DDCC00",
+    "gradients": [
+      "linear-gradient(135deg, #120508 0%, #1e0a10 100%)",
+      "linear-gradient(135deg, #0a0005 0%, #1a0510 50%, #12040a 100%)",
+      "linear-gradient(135deg, #0e0408 0%, #1a0a12 100%)",
+      "linear-gradient(135deg, #100610 0%, #200c18 100%)"
+    ],
+    "shape_types": [
+      "triangle",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.35,
+    "shape_border_width": 6,
+    "shape_size_range": [
+      70,
+      110
+    ],
+    "shape_animations": [
+      "rotate",
+      "bounce",
+      "rotate"
+    ],
+    "shape_anim_speed": [
+      2.0,
+      1.5,
+      2.5
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromRight",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "flicker"
+    ],
+    "text_anim_speed": 0.5,
+    "font_weight_title": 900,
+    "font_weight_body": 700,
+    "letter_spacing": "0.12em",
+    "text_transform": "uppercase",
+    "quote_border_width": 10,
+    "transition_speed": 0.3,
+    "progress_bar_color": "#FF2244",
+    "overall_intensity": "intense"
+  },
+  "duration_seconds": 108,
+  "slide_count": 11,
+  "presentation": {
+    "presentation_title": "The Yes Ladder",
+    "total_duration_seconds": 108,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The Yes Ladder",
+        "subtitle": "getting small agreements that lead to a big one.",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "Do you think employee retention matters?",
+        "body_text": "\"Would you agree training helps retention?\" Yes.",
+        "duration": 8
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "\"DO YOU THINK EMPLOYEE",
+        "big_text": "retention matters?\" Yes",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "\"Would you agree training helps retention?\" Yes",
+          "\"Should we invest more in training?\" Yes",
+          "\"Great — here's my $200K training proposal.\" Each yes primed the next",
+          "By the time you see the real ask, you've already psychologically committed",
+          "Saying no now feels inconsistent"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Are You Being Played?",
+        "big_text": "WATCH.",
+        "body_text": "This tactic is used on you more than you realize.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "AI connection: Chatbots and AI sales tools are built on yes ladders.",
+        "body_text": "They ask easy questions first (\"Looking for a better solution?\"), building agreement momentum before the pitch.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "THEY ASK EASY QUESTIONS",
+        "body_text": "They ask easy questions first (\"Looking for a better solution?\"), building agreement momentum before the pitch.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "AI connection: Chatbots and AI sales tools are built on yes ladders.",
+        "body_text": "They ask easy questions first (\"Looking for a better solution?\"), building agreement momentum before the pitch.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "\"WOULD YOU AGREE TRAINING",
+        "big_text": "helps retention?\" Yes.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "\"Should we invest more in training?\" Yes.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE YES LADDER",
+        "follow_up_texts": [
+          "Count the yeses. If someone is stacking easy agreements, the big ask is coming. That's when you need to pause and evalua",
+          "Takeaway: Count the yeses.",
+          "If someone is stacking easy agreements, the big ask is coming."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

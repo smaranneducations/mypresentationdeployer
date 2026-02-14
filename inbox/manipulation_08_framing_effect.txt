@@ -1,0 +1,4 @@
+The Framing Effect — Tversky & Kahneman, 1981.
+Same information, different frame, completely different decision. "This surgery has a 90% survival rate" vs "This surgery has a 10% mortality rate." Identical facts. But one makes you say yes, the other makes you hesitate. How information is presented changes what you choose — even when the data is the same.
+AI connection: AI-generated content, news summaries, and chatbot responses frame information constantly. The model decides what to emphasize and what to bury. You read the frame, not the fact.
+Takeaway: When someone presents you with a stat or fact, mentally reframe it. Flip the percentage. Reverse the angle. The version they chose to show you was deliberate.

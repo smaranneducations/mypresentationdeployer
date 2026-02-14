@@ -1,0 +1,142 @@
+{
+  "theme": "technology",
+  "design": {
+    "color_bg_primary": "#050510",
+    "color_accent_1": "#00EEFF",
+    "color_accent_2": "#00FF88",
+    "color_accent_3": "#4488FF",
+    "color_accent_4": "#AA55FF",
+    "gradients": [
+      "linear-gradient(135deg, #050515 0%, #0a1025 100%)",
+      "linear-gradient(135deg, #000a10 0%, #0a2030 50%, #051520 100%)",
+      "linear-gradient(135deg, #050510 0%, #0a0a20 100%)",
+      "linear-gradient(135deg, #000510 0%, #0a1530 100%)"
+    ],
+    "shape_types": [
+      "square",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.3,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      60,
+      100
+    ],
+    "shape_animations": [
+      "rotate",
+      "float",
+      "rotate"
+    ],
+    "shape_anim_speed": [
+      3.0,
+      4.0,
+      2.5
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromRight",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "flicker"
+    ],
+    "text_anim_speed": 0.6,
+    "font_weight_title": 900,
+    "font_weight_body": 600,
+    "letter_spacing": "0.08em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.4,
+    "progress_bar_color": "#00EEFF",
+    "overall_intensity": "sharp"
+  },
+  "duration_seconds": 103,
+  "slide_count": 10,
+  "presentation": {
+    "presentation_title": "Newton's Flaming Laser Sword",
+    "total_duration_seconds": 103,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "Newton's Flaming Laser Sword",
+        "subtitle": "Mike Alder, 2004.",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "If something cannot be settled by experiment, it is not worth debating.",
+        "body_text": "If you can't test it, measure it, or observe it — stop arguing about it.",
+        "duration": 13
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "\"IF SOMETHING CANNOT BE",
+        "big_text": "settled by experiment, it",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "If you can't test it, measure it, or observe it — stop",
+          "Most office debates, social media wars, and strategy disagreements fail this test",
+          "They're unfalsifiable opinion contests disguised as intellectual discourse",
+          "AI connection: Much of the \"AI consciousness\" and \"AI sentience\" debate fails",
+          "If you can't design an experiment to settle it, the debate is"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Can You Cut Through The Noise?",
+        "big_text": "SHARP.",
+        "body_text": "One mental tool. Infinite clarity.",
+        "duration": 9
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "IF YOU CAN'T TEST",
+        "big_text": "it, measure it, or",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "Most office debates, social media wars, and strategy disagreements fail this test.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "Here Is The Point",
+        "emphasis_text": "THEY'RE UNFALSIFIABLE OPINION CONTESTS",
+        "body_text": "They're unfalsifiable opinion contests disguised as intellectual discourse.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Principle",
+        "quote_text": "AI connection: Much of the \"AI consciousness\" and \"AI sentience\" debate fails the Laser Sword test.",
+        "body_text": "Think about it.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "NEWTON'S",
+        "follow_up_texts": [
+          "Before entering a debate, ask: is there an experiment or piece of data that could settle this? If not, you're not debati",
+          "If you can't design an experiment to settle it, the debate is philosophical entertainment, not progress.",
+          "Takeaway: Before entering a debate, ask: is there an experiment or piece of data that could settle this?"
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

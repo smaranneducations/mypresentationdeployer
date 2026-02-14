@@ -1,0 +1,134 @@
+{
+  "theme": "philosophy",
+  "design": {
+    "color_bg_primary": "#080508",
+    "color_accent_1": "#BB88FF",
+    "color_accent_2": "#FFD700",
+    "color_accent_3": "#DDDDFF",
+    "color_accent_4": "#8866CC",
+    "gradients": [
+      "linear-gradient(135deg, #0a0510 0%, #15101e 100%)",
+      "linear-gradient(135deg, #080410 0%, #14101e 50%, #0e0a18 100%)",
+      "linear-gradient(135deg, #0a060e 0%, #15101c 100%)",
+      "linear-gradient(135deg, #0c0812 0%, #1a1225 100%)"
+    ],
+    "shape_types": [
+      "circle",
+      "triangle",
+      "circle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.2,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      80,
+      130
+    ],
+    "shape_animations": [
+      "float",
+      "float",
+      "float"
+    ],
+    "shape_anim_speed": [
+      5.0,
+      6.0,
+      7.0
+    ],
+    "text_entry_animations": [
+      "slideFromTop",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 1.0,
+    "font_weight_title": 800,
+    "font_weight_body": 500,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.7,
+    "progress_bar_color": "#BB88FF",
+    "overall_intensity": "contemplative"
+  },
+  "duration_seconds": 91,
+  "slide_count": 9,
+  "presentation": {
+    "presentation_title": "RED HERRING",
+    "total_duration_seconds": 91,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "RED HERRING",
+        "subtitle": "Introducing an irrelevant topic to divert attention.",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "Think about how hard the team has been working.",
+        "body_text": "It's also not the question.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "YOU ASK WHY THE",
+        "big_text": "project is over budget",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "They answer: \"Think about how hard the team has been working.\" Effort",
+          "It's also not the question",
+          "Red herrings drag the conversation away from what actually matters",
+          "Politicians do it",
+          "So do we when we're defensive"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Do You Fall For This?",
+        "big_text": "THINK.",
+        "body_text": "This logical trap is everywhere — and you don't see it.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "The original issue never gets addressed.",
+        "body_text": "We leave the conversation having talked about something else entirely.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "CAN WE STAY ON",
+        "body_text": "Can we stay on that?\" Takeaway: We do this when we don't want to answer.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "The original issue never gets addressed.",
+        "body_text": "We leave the conversation having talked about something else entirely.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "RED HERRING",
+        "follow_up_texts": [
+          "Can we stay on that?\" Takeaway: We do this when we don't want to answer.",
+          "Name it: \"That might be true, but it doesn't address what I asked.",
+          "If you're changing the subject, you're often hiding from the real one."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

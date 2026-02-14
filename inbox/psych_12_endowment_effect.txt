@@ -1,0 +1,4 @@
+The Endowment Effect — Richard Thaler, 1980.
+You overvalue things simply because you own them. A mug you own feels worth $7. The identical mug in a store feels worth $3. Ownership inflates perceived value. This is why people overprice their houses, overvalue their ideas, and refuse to abandon projects they started.
+AI connection: Companies overvalue their proprietary AI models the same way. "Our in-house model" feels superior to better external tools simply because they built it. The endowment effect makes organizations resist adopting better technology.
+Takeaway: Ask yourself: if I didn't already own this (idea, project, stock, strategy), would I choose to acquire it today? If the answer is no, the endowment effect is clouding your judgment.

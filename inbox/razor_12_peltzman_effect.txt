@@ -1,0 +1,4 @@
+The Peltzman Effect — Sam Peltzman, 1975.
+Safety measures cause riskier behavior. Seatbelts made people drive faster. Helmets made cyclists take more risks. Padding on playground equipment made kids play more recklessly. Safety doesn't reduce total risk — it reallocates it. People have a "risk thermostat" and compensate for added safety by taking more chances.
+AI connection: AI safety tools in coding, writing, and decision-making may create the same effect. "AI will catch my errors" leads to less careful human work. AI spell-check made people worse spellers. AI code review makes developers less rigorous. The safety net becomes a license for carelessness.
+Takeaway: Safety tools change behavior. If you feel safer, you'll take more risks — often unconsciously. Don't let the safety net replace your own vigilance.

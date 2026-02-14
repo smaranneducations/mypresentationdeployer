@@ -1,0 +1,4 @@
+The Ostrich Effect — Galai & Sade, 2006.
+People avoid negative information by pretending it doesn't exist. Investors check their portfolios in bull markets and avoid looking during crashes. People skip doctor appointments when they suspect bad news. Leaders ignore dashboards when metrics decline.
+AI connection: AI alert systems generate so many warnings that people develop "alert fatigue" — a digital ostrich effect. When the AI flags 200 risks, you stop reading them. The critical alert gets buried in noise, and you never look.
+Takeaway: The information you're most avoiding is probably the information you most need. Force yourself to look at the data you don't want to see. That's where the real decisions are hiding.

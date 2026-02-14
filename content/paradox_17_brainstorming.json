@@ -1,0 +1,147 @@
+{
+  "theme": "philosophy",
+  "design": {
+    "color_bg_primary": "#080508",
+    "color_accent_1": "#BB88FF",
+    "color_accent_2": "#FFD700",
+    "color_accent_3": "#DDDDFF",
+    "color_accent_4": "#8866CC",
+    "gradients": [
+      "linear-gradient(135deg, #0a0510 0%, #15101e 100%)",
+      "linear-gradient(135deg, #080410 0%, #14101e 50%, #0e0a18 100%)",
+      "linear-gradient(135deg, #0a060e 0%, #15101c 100%)",
+      "linear-gradient(135deg, #0c0812 0%, #1a1225 100%)"
+    ],
+    "shape_types": [
+      "circle",
+      "triangle",
+      "circle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.2,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      80,
+      130
+    ],
+    "shape_animations": [
+      "float",
+      "float",
+      "float"
+    ],
+    "shape_anim_speed": [
+      5.0,
+      6.0,
+      7.0
+    ],
+    "text_entry_animations": [
+      "slideFromTop",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 1.0,
+    "font_weight_title": 800,
+    "font_weight_body": 500,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.7,
+    "progress_bar_color": "#BB88FF",
+    "overall_intensity": "contemplative"
+  },
+  "duration_seconds": 109,
+  "slide_count": 11,
+  "presentation": {
+    "presentation_title": "The Brainstorming Paradox",
+    "total_duration_seconds": 109,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The Brainstorming Paradox",
+        "subtitle": "Groups brainstorming together produce fewer and worse ideas than the same individuals...",
+        "duration": 7
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "GROUPS BRAINSTORMING TOGETHER PRODUCE",
+        "big_text": "fewer and worse ideas",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "The research is clear: social loafing, conformity pressure, and anchoring on the",
+          "Yet every company keeps doing brainstorm sessions because they FEEL productive",
+          "AI connection: AI brainstorming tools are actually better here — they don't",
+          "The paradox: an AI brainstorming alone outperforms a human group brainstorming together"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Does This Break Your Brain?",
+        "big_text": "THINK.",
+        "body_text": "The truth is the opposite of what you'd expect.",
+        "duration": 9
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "THE RESEARCH IS CLEAR:",
+        "big_text": "social loafing, conformity pre",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "Yet every company keeps doing brainstorm sessions because they FEEL productive.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "Here Is The Point",
+        "emphasis_text": "AI CONNECTION: AI BRAINSTORMING",
+        "body_text": "AI connection: AI brainstorming tools are actually better here — they don't feel social pressure, don't anchor on the first idea, and generate without",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Principle",
+        "quote_text": "The paradox: an AI brainstorming alone outperforms a human group brainstorming together.",
+        "body_text": "Think about it.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "GROUPS BRAINSTORMING TOGETHER PRODUCE",
+        "big_text": "fewer and worse ideas",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "The research is clear: social loafing, conformity pressure, and anchoring on the first idea all kill creativity.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE BRAINSTORMING PARADOX",
+        "follow_up_texts": [
+          "Brainstorm alone first. Write your ideas BEFORE the meeting. Then share. If you brainstorm live in a group, you'll conve",
+          "Write your ideas BEFORE the meeting.",
+          "Then share."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

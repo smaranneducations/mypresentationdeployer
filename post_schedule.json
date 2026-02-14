@@ -1,0 +1,21 @@
+{
+  "category_index": 1,
+  "posts_today": 0,
+  "last_post_date": "2026-02-13",
+  "last_post_time": "2026-02-13 23:59:00",
+  "total_posts": 2,
+  "history": [
+    {
+      "file": "ceo_01_steve_jobs.txt",
+      "theme": "leadership",
+      "post_id": "urn:li:ugcPost:7428210562800594944",
+      "timestamp": "20260213_235507"
+    },
+    {
+      "file": "fairytale_17_tortoise_hare.txt",
+      "theme": "storytelling",
+      "post_id": "urn:li:ugcPost:7428211656197058561",
+      "timestamp": "20260213_235934"
+    }
+  ]
+}

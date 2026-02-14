@@ -1,0 +1,4 @@
+The Streetlight Effect (Drunkard's Search) — Abraham Kaplan, 1964.
+A man loses his keys in a dark alley but searches under the streetlight because "the light is better here." We look for answers where it's easy to look, not where the answers actually are. Companies survey satisfied customers instead of the ones who left. Researchers study what's measurable, not what's important.
+AI connection: AI searches where the data is, not where the truth is. If training data has gaps, the model doesn't know what it doesn't know — it just searches the lit area. AI-powered analytics feel comprehensive but only cover the streetlight. The dark alley — unlabeled data, edge cases, silent users — goes unsearched.
+Takeaway: Ask yourself: am I searching where the answer is, or where the search is easy? The most important insights are usually in the dark — where nobody is looking because it's uncomfortable, expensive, or hard.

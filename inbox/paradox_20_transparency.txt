@@ -1,0 +1,4 @@
+The Transparency Paradox — Ethan Bernstein, 2012.
+More workplace transparency should improve performance. Instead, it often reduces it. When employees know they're being watched, they hide their best tricks, avoid experimentation, and perform safe mediocrity. The observation changes the behavior. Total visibility creates total conformity.
+AI connection: AI monitoring tools in the workplace — screen tracking, keystroke logging, productivity scoring — are the ultimate transparency. And they're producing exactly what Bernstein predicted: compliant, fearful, uncreative employees gaming metrics instead of doing great work.
+Takeaway: If you watch people too closely, they'll stop doing anything interesting. The best work happens when people have room to fail privately before succeeding publicly.

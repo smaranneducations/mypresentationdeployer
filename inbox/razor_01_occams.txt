@@ -1,0 +1,4 @@
+Occam's Razor — William of Ockham, ~1320.
+The simplest explanation is usually the correct one. Your coworker didn't reply to your email? They're probably busy — not plotting against you. The server went down? Probably a misconfiguration, not a hack. When you have competing explanations, start with the one that requires the fewest assumptions.
+AI connection: AI models often violate Occam's Razor by finding complex patterns in noise. A 100-billion-parameter model might "explain" data with a baroque theory when a simple rule does the same thing better. More parameters don't mean more truth.
+Takeaway: Before building a complex theory, ask: is there a simpler explanation I'm ignoring because it's less interesting? The boring answer is usually the right one.

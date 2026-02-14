@@ -1,0 +1,139 @@
+{
+  "theme": "business",
+  "design": {
+    "color_bg_primary": "#08080E",
+    "color_accent_1": "#4488FF",
+    "color_accent_2": "#FFD700",
+    "color_accent_3": "#FFFFFF",
+    "color_accent_4": "#88AACC",
+    "gradients": [
+      "linear-gradient(135deg, #0a1020 0%, #152035 100%)",
+      "linear-gradient(135deg, #080e1a 0%, #152540 50%, #101c30 100%)",
+      "linear-gradient(135deg, #0a0f18 0%, #151e2e 100%)",
+      "linear-gradient(135deg, #0c1525 0%, #1a2a48 100%)"
+    ],
+    "shape_types": [
+      "square",
+      "square",
+      "square"
+    ],
+    "shape_count_per_slide": 2,
+    "shape_opacity": 0.2,
+    "shape_border_width": 4,
+    "shape_size_range": [
+      70,
+      100
+    ],
+    "shape_animations": [
+      "rotate",
+      "float"
+    ],
+    "shape_anim_speed": [
+      5.0,
+      6.0
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromLeft",
+      "slideFromBottom"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 0.7,
+    "font_weight_title": 900,
+    "font_weight_body": 600,
+    "letter_spacing": "0.08em",
+    "text_transform": "uppercase",
+    "quote_border_width": 8,
+    "transition_speed": 0.5,
+    "progress_bar_color": "#4488FF",
+    "overall_intensity": "bold"
+  },
+  "duration_seconds": 103,
+  "slide_count": 10,
+  "presentation": {
+    "presentation_title": "The First 90 Days Performance Theater",
+    "total_duration_seconds": 103,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The First 90 Days Performance Theater",
+        "subtitle": "Your first 90 days at a new job aren't about doing great work. They're about performing...",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "cultural integration score",
+        "body_text": "Takeaway: The first 90 days are an audition, not a job.",
+        "duration": 13
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "YOUR FIRST 90 DAYS",
+        "big_text": "at a new job",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "They're about performing competence while gathering intelligence",
+          "Everyone is watching how you behave — not what you produce",
+          "Do you ask questions or pretend to know?",
+          "Do you challenge or conform?",
+          "Do you build alliances or go solo?"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Did Anyone Tell You This?",
+        "big_text": "NO.",
+        "body_text": "Nobody tells you the real rules. Until now.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "AI connection: AI onboarding analytics now track your first 90 days — login times, tool adoption speed, Slack activity, meeting attendance.",
+        "body_text": "Your \"cultural integration score\" is being computed before your first performance review.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "YOUR \"CULTURAL INTEGRATION SCORE\"",
+        "body_text": "Your \"cultural integration score\" is being computed before your first performance review.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "AI connection: AI onboarding analytics now track your first 90 days — login times, tool adoption speed, Slack activity, meeting attendance.",
+        "body_text": "Your \"cultural integration score\" is being computed before your first performance review.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "THEY'RE ABOUT PERFORMING COMPETENCE",
+        "big_text": "while gathering intelligence.",
+        "duration": 9
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE",
+        "follow_up_texts": [
+          "The first 90 days are an audition, not a job. Optimize for perception AND substance. What people believe about you in mo",
+          "Takeaway: The first 90 days are an audition, not a job.",
+          "Optimize for perception AND substance."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

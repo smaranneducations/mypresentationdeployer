@@ -1,0 +1,142 @@
+{
+  "theme": "education",
+  "design": {
+    "color_bg_primary": "#0a0a10",
+    "color_accent_1": "#5588FF",
+    "color_accent_2": "#FF8844",
+    "color_accent_3": "#FFFFFF",
+    "color_accent_4": "#44CC88",
+    "gradients": [
+      "linear-gradient(135deg, #0a0e18 0%, #15202e 100%)",
+      "linear-gradient(135deg, #080a14 0%, #121c2a 50%, #0e1822 100%)",
+      "linear-gradient(135deg, #0a0c16 0%, #151e28 100%)",
+      "linear-gradient(135deg, #0c1020 0%, #1a2538 100%)"
+    ],
+    "shape_types": [
+      "circle",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.3,
+    "shape_border_width": 4,
+    "shape_size_range": [
+      70,
+      110
+    ],
+    "shape_animations": [
+      "float",
+      "bounce",
+      "rotate"
+    ],
+    "shape_anim_speed": [
+      3.5,
+      2.5,
+      4.0
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromBottom",
+      "slideFromRight",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 0.7,
+    "font_weight_title": 800,
+    "font_weight_body": 600,
+    "letter_spacing": "0.05em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.5,
+    "progress_bar_color": "#5588FF",
+    "overall_intensity": "engaging"
+  },
+  "duration_seconds": 96,
+  "slide_count": 10,
+  "presentation": {
+    "presentation_title": "The Socratic Method",
+    "total_duration_seconds": 96,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The Socratic Method",
+        "subtitle": "Socrates, ~400 BC.",
+        "duration": 7
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "ANSWER WITH QUESTIONS",
+        "big_text": "Look again.",
+        "duration": 6
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "Challenge assumptions and definitions until reasoning is exposed and tested",
+          "Excels at uncovering weak logic, building rigor, and teaching people to think,",
+          "Blind spot: Can feel hostile or slow; not every context needs dialectic",
+          "Power dynamics matter",
+          "Use for critical thinking, teaching, and high-stakes reasoning"
+        ],
+        "duration": 13
+      },
+      {
+        "slide_type": "question",
+        "heading": "Do You Use This Framework?",
+        "big_text": "HOW?",
+        "body_text": "The best thinkers use structured approaches.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "Avoid when speed or rapport is the priority.",
+        "body_text": "This changes how you see everything.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "AVOID WHEN SPEED OR",
+        "body_text": "Avoid when speed or rapport is the priority.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "Avoid when speed or rapport is the priority.",
+        "body_text": "Remember this.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "CHALLENGE ASSUMPTIONS AND DEFINITIONS",
+        "big_text": "until reasoning is exposed",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "Excels at uncovering weak logic, building rigor, and teaching people to think, not just to agree.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE SOCRATIC METHOD",
+        "follow_up_texts": [
+          "Power dynamics matter.",
+          "Use for critical thinking, teaching, and high-stakes reasoning.",
+          "Avoid when speed or rapport is the priority."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

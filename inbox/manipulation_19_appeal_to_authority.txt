@@ -1,0 +1,4 @@
+Appeal to Authority — "Trust me, I'm an expert."
+A famous CEO endorses a strategy. A doctor promotes a supplement. A "LinkedIn influencer" with 500K followers gives career advice. We defer to authority even when the authority has no expertise in the specific area. The lab coat, the title, the follower count — they substitute for actual evidence.
+AI connection: "AI recommends this" has become the new appeal to authority. People trust AI outputs the way they trust a doctor's opinion — without checking if the model was trained on relevant, accurate data.
+Takeaway: Authority is not evidence. Ask: is this person an expert in THIS specific thing? And are they showing data, or just asserting?

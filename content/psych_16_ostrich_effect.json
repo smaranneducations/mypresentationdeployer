@@ -1,0 +1,146 @@
+{
+  "theme": "science",
+  "design": {
+    "color_bg_primary": "#060810",
+    "color_accent_1": "#00DDCC",
+    "color_accent_2": "#FFFFFF",
+    "color_accent_3": "#88BBDD",
+    "color_accent_4": "#44DD88",
+    "gradients": [
+      "linear-gradient(135deg, #060a12 0%, #0e1520 100%)",
+      "linear-gradient(135deg, #040810 0%, #0c1520 50%, #081018 100%)",
+      "linear-gradient(135deg, #06080e 0%, #0e121c 100%)",
+      "linear-gradient(135deg, #080c15 0%, #101a28 100%)"
+    ],
+    "shape_types": [
+      "triangle",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.25,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      60,
+      90
+    ],
+    "shape_animations": [
+      "rotate",
+      "rotate",
+      "float"
+    ],
+    "shape_anim_speed": [
+      4.0,
+      5.0,
+      6.0
+    ],
+    "text_entry_animations": [
+      "slideFromTop",
+      "slideFromLeft",
+      "slideFromBottom"
+    ],
+    "text_special_effects": [],
+    "text_anim_speed": 0.7,
+    "font_weight_title": 800,
+    "font_weight_body": 500,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 4,
+    "transition_speed": 0.5,
+    "progress_bar_color": "#00DDCC",
+    "overall_intensity": "precise"
+  },
+  "duration_seconds": 109,
+  "slide_count": 11,
+  "presentation": {
+    "presentation_title": "The Ostrich Effect",
+    "total_duration_seconds": 109,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The Ostrich Effect",
+        "subtitle": "Galai & Sade, 2006.",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "alert fatigue",
+        "body_text": "When the AI flags 200 risks, you stop reading them.",
+        "duration": 9
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "PEOPLE AVOID NEGATIVE INFORMATION",
+        "big_text": "by pretending it doesn't",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "Investors check their portfolios in bull markets and avoid looking during crashes",
+          "People skip doctor appointments when they suspect bad news",
+          "Leaders ignore dashboards when metrics decline",
+          "AI connection: AI alert systems generate so many warnings that people develop",
+          "When the AI flags 200 risks, you stop reading them"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Why Do You Do This?",
+        "big_text": "WHY?",
+        "body_text": "Your brain has a pattern you've never noticed.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "The critical alert gets buried in noise, and you never look.",
+        "body_text": "This changes how you see everything.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "THE CRITICAL ALERT GETS",
+        "body_text": "The critical alert gets buried in noise, and you never look.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "The critical alert gets buried in noise, and you never look.",
+        "body_text": "Remember this.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "INVESTORS CHECK THEIR PORTFOLIOS",
+        "big_text": "in bull markets and",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "People skip doctor appointments when they suspect bad news.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE OSTRICH EFFECT",
+        "follow_up_texts": [
+          "The information you're most avoiding is probably the information you most need. Force yourself to look at the data you d",
+          "Takeaway: The information you're most avoiding is probably the information you most need.",
+          "Force yourself to look at the data you don't want to see."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

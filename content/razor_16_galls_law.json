@@ -1,0 +1,135 @@
+{
+  "theme": "technology",
+  "design": {
+    "color_bg_primary": "#050510",
+    "color_accent_1": "#00EEFF",
+    "color_accent_2": "#00FF88",
+    "color_accent_3": "#4488FF",
+    "color_accent_4": "#AA55FF",
+    "gradients": [
+      "linear-gradient(135deg, #050515 0%, #0a1025 100%)",
+      "linear-gradient(135deg, #000a10 0%, #0a2030 50%, #051520 100%)",
+      "linear-gradient(135deg, #050510 0%, #0a0a20 100%)",
+      "linear-gradient(135deg, #000510 0%, #0a1530 100%)"
+    ],
+    "shape_types": [
+      "square",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.3,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      60,
+      100
+    ],
+    "shape_animations": [
+      "rotate",
+      "float",
+      "rotate"
+    ],
+    "shape_anim_speed": [
+      3.0,
+      4.0,
+      2.5
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromRight",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "flicker"
+    ],
+    "text_anim_speed": 0.6,
+    "font_weight_title": 900,
+    "font_weight_body": 600,
+    "letter_spacing": "0.08em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.4,
+    "progress_bar_color": "#00EEFF",
+    "overall_intensity": "sharp"
+  },
+  "duration_seconds": 94,
+  "slide_count": 9,
+  "presentation": {
+    "presentation_title": "Gall's Law",
+    "total_duration_seconds": 94,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "Gall's Law",
+        "subtitle": "John Gall, 1975.",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "A complex system that works is invariably found to have evolved from a simple system that worked.",
+        "body_text": "It must start simple, prove itself, then grow.",
+        "duration": 13
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "\"A COMPLEX SYSTEM THAT",
+        "big_text": "works is invariably found",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "It must start simple, prove itself, then grow",
+          "Every attempt to build something big from the beginning fails",
+          "AI connection: This is why massive \"enterprise AI transformations\" fail and small",
+          "You can't deploy AI across 50 departments simultaneously",
+          "Start with one use case that works"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Can You Cut Through The Noise?",
+        "big_text": "SHARP.",
+        "body_text": "One mental tool. Infinite clarity.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "Then expand.",
+        "body_text": "Gall's Law is the most violated rule in corporate AI strategy.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "GALL'S LAW IS THE",
+        "body_text": "Gall's Law is the most violated rule in corporate AI strategy.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "Then expand.",
+        "body_text": "Gall's Law is the most violated rule in corporate AI strategy.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "GALL'S LAW",
+        "follow_up_texts": [
+          "Start simple. Get it working. Then add complexity. If you start with the complex version, you'll never get to the workin",
+          "Then add complexity.",
+          "If you start with the complex version, you'll never get to the working version."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

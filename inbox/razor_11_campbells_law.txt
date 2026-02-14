@@ -1,0 +1,4 @@
+Campbell's Law — Donald Campbell, 1979.
+"The more a quantitative indicator is used for social decision-making, the more it will corrupt the processes it monitors." Similar to Goodhart's Law but darker: high-stakes metrics don't just get gamed — they actively corrupt the system. Schools that tie funding to test scores don't just teach to the test — they falsify results.
+AI connection: AI hiring scores are becoming high-stakes metrics. When your AI resume screener decides who gets interviewed, candidates optimize for the algorithm — not for the job. The hiring process gets corrupted by the tool meant to improve it.
+Takeaway: The higher the stakes tied to a metric, the faster it corrupts. Use multiple measures. Rotate them. And never make a single number the sole basis for important decisions.

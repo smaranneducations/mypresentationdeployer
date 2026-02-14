@@ -1,0 +1,4 @@
+The Contrast Principle — Robert Cialdini.
+Show something expensive or bad first, and everything after looks better by comparison. Real estate agents show you a terrible house first — then the one they actually want to sell looks amazing. Recruiters describe the worst parts of the job first, so the offer feels generous. Your brain doesn't evaluate in absolutes; it evaluates in contrast.
+AI connection: AI recommendation engines sequence what you see. That first overpriced option in your feed? It's setting the contrast for what comes next.
+Takeaway: The order in which you see options is never random. Someone chose what you'd see first — to make what comes second feel like a win.

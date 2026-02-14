@@ -1,0 +1,155 @@
+{
+  "theme": "politics",
+  "design": {
+    "color_bg_primary": "#0a0505",
+    "color_accent_1": "#FF2244",
+    "color_accent_2": "#FFFFFF",
+    "color_accent_3": "#223388",
+    "color_accent_4": "#DDCC00",
+    "gradients": [
+      "linear-gradient(135deg, #120508 0%, #1e0a10 100%)",
+      "linear-gradient(135deg, #0a0005 0%, #1a0510 50%, #12040a 100%)",
+      "linear-gradient(135deg, #0e0408 0%, #1a0a12 100%)",
+      "linear-gradient(135deg, #100610 0%, #200c18 100%)"
+    ],
+    "shape_types": [
+      "triangle",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.35,
+    "shape_border_width": 6,
+    "shape_size_range": [
+      70,
+      110
+    ],
+    "shape_animations": [
+      "rotate",
+      "bounce",
+      "rotate"
+    ],
+    "shape_anim_speed": [
+      2.0,
+      1.5,
+      2.5
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromRight",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "flicker"
+    ],
+    "text_anim_speed": 0.5,
+    "font_weight_title": 900,
+    "font_weight_body": 700,
+    "letter_spacing": "0.12em",
+    "text_transform": "uppercase",
+    "quote_border_width": 10,
+    "transition_speed": 0.3,
+    "progress_bar_color": "#FF2244",
+    "overall_intensity": "intense"
+  },
+  "duration_seconds": 117,
+  "slide_count": 12,
+  "presentation": {
+    "presentation_title": "The Framing Effect",
+    "total_duration_seconds": 117,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The Framing Effect",
+        "subtitle": "Tversky & Kahneman, 1981.",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "This surgery has a 90% survival rate",
+        "body_text": "But one makes you say yes, the other makes you hesitate.",
+        "duration": 8
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "SAME INFORMATION, DIFFERENT FRAME",
+        "big_text": "completely different decision",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "\"This surgery has a 90% survival rate\" vs \"This surgery has a",
+          "But one makes you say yes, the other makes you hesitate",
+          "How information is presented changes what you choose — even when the",
+          "AI connection: AI-generated content, news summaries, and chatbot responses frame information constantly",
+          "The model decides what to emphasize and what to bury"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Are You Being Played?",
+        "big_text": "WATCH.",
+        "body_text": "This tactic is used on you more than you realize.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "You read the frame, not the fact.",
+        "body_text": "This changes how you see everything.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "YOU READ THE FRAME,",
+        "body_text": "You read the frame, not the fact.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "You read the frame, not the fact.",
+        "body_text": "Remember this.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "\"THIS SURGERY HAS A",
+        "big_text": "90% survival rate\" vs",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "But one makes you say yes, the other makes you hesitate.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "Here Is The Point",
+        "emphasis_text": "HOW INFORMATION IS PRESENTED",
+        "body_text": "How information is presented changes what you choose — even when the data is the same.",
+        "duration": 9
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE FRAMING EFFECT",
+        "follow_up_texts": [
+          "When someone presents you with a stat or fact, mentally reframe it. Flip the percentage. Reverse the angle. The version ",
+          "Flip the percentage.",
+          "Reverse the angle."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

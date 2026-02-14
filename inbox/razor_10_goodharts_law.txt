@@ -1,0 +1,4 @@
+Goodhart's Law — Charles Goodhart, 1975.
+"When a measure becomes a target, it ceases to be a good measure." Set a target for number of bugs fixed? Developers write more bugs to fix. Measure teachers by test scores? They teach to the test. Measure employees by hours logged? They pad hours. The metric gets optimized; the actual goal gets forgotten.
+AI connection: This is AI's deepest problem. Every AI is optimizing a metric. But the metric is NEVER the real goal — it's a proxy. Optimize for "engagement"? You get rage-bait. Optimize for "accuracy on benchmarks"? You get a model that aces tests but fails in production. The metric is gamed; the goal is missed.
+Takeaway: Whenever you set a metric, immediately ask: how would a smart person game this? If gaming is possible, the metric will be gamed. Measure what matters, not what's easy to measure.

@@ -1,0 +1,142 @@
+{
+  "theme": "technology",
+  "design": {
+    "color_bg_primary": "#050510",
+    "color_accent_1": "#00EEFF",
+    "color_accent_2": "#00FF88",
+    "color_accent_3": "#4488FF",
+    "color_accent_4": "#AA55FF",
+    "gradients": [
+      "linear-gradient(135deg, #050515 0%, #0a1025 100%)",
+      "linear-gradient(135deg, #000a10 0%, #0a2030 50%, #051520 100%)",
+      "linear-gradient(135deg, #050510 0%, #0a0a20 100%)",
+      "linear-gradient(135deg, #000510 0%, #0a1530 100%)"
+    ],
+    "shape_types": [
+      "square",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.3,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      60,
+      100
+    ],
+    "shape_animations": [
+      "rotate",
+      "float",
+      "rotate"
+    ],
+    "shape_anim_speed": [
+      3.0,
+      4.0,
+      2.5
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromRight",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "flicker"
+    ],
+    "text_anim_speed": 0.6,
+    "font_weight_title": 900,
+    "font_weight_body": 600,
+    "letter_spacing": "0.08em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.4,
+    "progress_bar_color": "#00EEFF",
+    "overall_intensity": "sharp"
+  },
+  "duration_seconds": 105,
+  "slide_count": 10,
+  "presentation": {
+    "presentation_title": "The McNamara Fallacy",
+    "total_duration_seconds": 105,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The McNamara Fallacy",
+        "subtitle": "Named after Robert McNamara, Vietnam War.",
+        "duration": 7
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "STEP 1: MEASURE WHAT'S EASILY MEASURABLE",
+        "big_text": "Look again.",
+        "duration": 12
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "Step 2: Disregard what can't be measured",
+          "Step 3: Assume what can't be measured isn't important",
+          "Step 4: Assume what can't be measured doesn't exist",
+          "McNamara measured body counts and declared the war was being won",
+          "Morale, political will, and guerrilla resilience couldn't be quantified — so they"
+        ],
+        "duration": 16
+      },
+      {
+        "slide_type": "question",
+        "heading": "Can You Cut Through The Noise?",
+        "big_text": "SHARP.",
+        "body_text": "One mental tool. Infinite clarity.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "The war was lost.",
+        "body_text": "AI connection: AI dashboards are McNamara machines.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "THE MEASURABLE EATS THE",
+        "body_text": "The measurable eats the meaningful.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "The war was lost.",
+        "body_text": "AI connection: AI dashboards are McNamara machines.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "STEP 2: DISREGARD WHAT",
+        "big_text": "can't be measured.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "Step 3: Assume what can't be measured isn't important.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE MCNAMARA FALLACY",
+        "follow_up_texts": [
+          "Not everything that counts can be counted. If your strategy is driven entirely by metrics, you're measuring the war, not",
+          "The measurable eats the meaningful.",
+          "Takeaway: Not everything that counts can be counted."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+The Information Paradox.
+More information should lead to better decisions. It doesn't. After a certain point, more information makes decisions worse — not because the data is bad, but because your ability to process it collapses. Analysis paralysis isn't a personality flaw; it's a mathematical certainty. Humans can hold ~7 variables. Most decisions involve hundreds.
+AI connection: AI can process unlimited data — but it still needs a human to decide what MATTERS. Feeding an AI everything doesn't help if nobody defined the criteria. Garbage in, confident garbage out.
+Takeaway: The goal isn't more information. It's better filtering. Know what you need to decide, identify the 3-5 inputs that matter most, and ignore the rest. Deliberately.

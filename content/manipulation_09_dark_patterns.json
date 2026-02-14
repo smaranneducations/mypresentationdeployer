@@ -1,0 +1,141 @@
+{
+  "theme": "politics",
+  "design": {
+    "color_bg_primary": "#0a0505",
+    "color_accent_1": "#FF2244",
+    "color_accent_2": "#FFFFFF",
+    "color_accent_3": "#223388",
+    "color_accent_4": "#DDCC00",
+    "gradients": [
+      "linear-gradient(135deg, #120508 0%, #1e0a10 100%)",
+      "linear-gradient(135deg, #0a0005 0%, #1a0510 50%, #12040a 100%)",
+      "linear-gradient(135deg, #0e0408 0%, #1a0a12 100%)",
+      "linear-gradient(135deg, #100610 0%, #200c18 100%)"
+    ],
+    "shape_types": [
+      "triangle",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.35,
+    "shape_border_width": 6,
+    "shape_size_range": [
+      70,
+      110
+    ],
+    "shape_animations": [
+      "rotate",
+      "bounce",
+      "rotate"
+    ],
+    "shape_anim_speed": [
+      2.0,
+      1.5,
+      2.5
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromRight",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "flicker"
+    ],
+    "text_anim_speed": 0.5,
+    "font_weight_title": 900,
+    "font_weight_body": 700,
+    "letter_spacing": "0.12em",
+    "text_transform": "uppercase",
+    "quote_border_width": 10,
+    "transition_speed": 0.3,
+    "progress_bar_color": "#FF2244",
+    "overall_intensity": "intense"
+  },
+  "duration_seconds": 104,
+  "slide_count": 10,
+  "presentation": {
+    "presentation_title": "Dark Patterns",
+    "total_duration_seconds": 104,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "Dark Patterns",
+        "subtitle": "Harry Brignull coined the term, 2010.",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "unsubscribe",
+        "body_text": "The pre-checked box that signs you up for emails.",
+        "duration": 13
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "UI/UX DESIGN TRICKS THAT",
+        "big_text": "manipulate you into doing",
+        "duration": 10
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "The tiny \"unsubscribe\" link",
+          "The pre-checked box that signs you up for emails",
+          "\"Are you sure you want to miss out?\" instead of a simple",
+          "Confirm-shaming: \"No thanks, I don't want to save money.\"",
+          "AI connection: AI now personalizes dark patterns per user"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Are You Being Played?",
+        "big_text": "WATCH.",
+        "body_text": "This tactic is used on you more than you realize.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "The button placement, color, and guilt-trip text adapt based on your behavior data.",
+        "body_text": "Your dark pattern is different from your neighbor's — and optimized to work on you specifically.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "YOUR DARK PATTERN IS",
+        "body_text": "Your dark pattern is different from your neighbor's — and optimized to work on you specifically.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "The button placement, color, and guilt-trip text adapt based on your behavior data.",
+        "body_text": "Your dark pattern is different from your neighbor's — and optimized to work on you specifically.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "THE TINY \"UNSUBSCRIBE\" LINK.",
+        "big_text": "Look again.",
+        "duration": 9
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "DARK PATTERNS",
+        "follow_up_texts": [
+          "If a website makes it easy to sign up and hard to leave, that's not bad design — it's intentional. The friction is the p",
+          "Your dark pattern is different from your neighbor's — and optimized to work on you specifically.",
+          "Takeaway: If a website makes it easy to sign up and hard to leave, that's not bad design — it's intentional."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

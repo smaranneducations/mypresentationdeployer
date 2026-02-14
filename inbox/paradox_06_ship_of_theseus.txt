@@ -1,0 +1,4 @@
+The Ship of Theseus — Plutarch, ~75 AD.
+If you replace every plank of a ship, one at a time, is it still the same ship? Applied to companies: if every employee, every product line, and every strategy changes over 10 years, is it still the same company? Apple without Steve Jobs. Microsoft without Windows. Google without search.
+AI connection: If an AI model is retrained, fine-tuned, updated, and its architecture swapped — is it still the same AI? At what point does GPT-5 stop being "GPT" at all? Identity in tech has no clear boundaries.
+Takeaway: Identity isn't in the parts — it's in the pattern. Companies, products, and people change every component. What persists is the story we tell about continuity.

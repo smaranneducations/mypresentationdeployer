@@ -1,0 +1,4 @@
+What 360 Feedback Actually Measures.
+It doesn't measure performance. It measures popularity and political safety. Your peers rate you based on how you make them feel, not how well you do your job. Your manager rates you based on how manageable you are. The system rewards agreeableness and punishes anyone who challenges the status quo.
+AI connection: Companies are now using AI to analyze 360 feedback at scale — detecting "sentiment patterns" and "culture fit scores." Your free-text comments are being NLP-analyzed and scored by a model that has no context for nuance or sarcasm.
+Takeaway: 360 feedback is a social thermometer, not a performance metric. Use it to understand how you're perceived, not how you're performing. Those are very different things.

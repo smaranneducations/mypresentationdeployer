@@ -1,0 +1,4 @@
+Gall's Law — John Gall, 1975.
+"A complex system that works is invariably found to have evolved from a simple system that worked." You cannot design a complex system from scratch and expect it to work. It must start simple, prove itself, then grow. Every attempt to build something big from the beginning fails.
+AI connection: This is why massive "enterprise AI transformations" fail and small AI pilots succeed. You can't deploy AI across 50 departments simultaneously. Start with one use case that works. Then expand. Gall's Law is the most violated rule in corporate AI strategy.
+Takeaway: Start simple. Get it working. Then add complexity. If you start with the complex version, you'll never get to the working version. Every great system started as a small, ugly prototype.

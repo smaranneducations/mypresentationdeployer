@@ -1,0 +1,134 @@
+{
+  "theme": "politics",
+  "design": {
+    "color_bg_primary": "#0a0505",
+    "color_accent_1": "#FF2244",
+    "color_accent_2": "#FFFFFF",
+    "color_accent_3": "#223388",
+    "color_accent_4": "#DDCC00",
+    "gradients": [
+      "linear-gradient(135deg, #120508 0%, #1e0a10 100%)",
+      "linear-gradient(135deg, #0a0005 0%, #1a0510 50%, #12040a 100%)",
+      "linear-gradient(135deg, #0e0408 0%, #1a0a12 100%)",
+      "linear-gradient(135deg, #100610 0%, #200c18 100%)"
+    ],
+    "shape_types": [
+      "triangle",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.35,
+    "shape_border_width": 6,
+    "shape_size_range": [
+      70,
+      110
+    ],
+    "shape_animations": [
+      "rotate",
+      "bounce",
+      "rotate"
+    ],
+    "shape_anim_speed": [
+      2.0,
+      1.5,
+      2.5
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromRight",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "flicker"
+    ],
+    "text_anim_speed": 0.5,
+    "font_weight_title": 900,
+    "font_weight_body": 700,
+    "letter_spacing": "0.12em",
+    "text_transform": "uppercase",
+    "quote_border_width": 10,
+    "transition_speed": 0.3,
+    "progress_bar_color": "#FF2244",
+    "overall_intensity": "intense"
+  },
+  "duration_seconds": 90,
+  "slide_count": 9,
+  "presentation": {
+    "presentation_title": "Anchoring",
+    "total_duration_seconds": 90,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "Anchoring",
+        "subtitle": "Amos Tversky & Daniel Kahneman, 1974.",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "market rate",
+        "body_text": "One algorithm, millions of anchored expectations.",
+        "duration": 9
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "THE FIRST NUMBER YOU",
+        "big_text": "hear becomes your reference",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "A car listed at $50,000 feels like a deal at $42,000",
+          "But it was always a $38,000 car",
+          "The $50K was the anchor",
+          "In salary negotiation, whoever says a number first sets the anchor",
+          "Every counter-offer orbits that number"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Are You Being Played?",
+        "big_text": "WATCH.",
+        "body_text": "This tactic is used on you more than you realize.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "AI connection: AI-generated \"market rate\" estimates on job sites set anchors for millions of salary negotiations simultaneously.",
+        "body_text": "One algorithm, millions of anchored expectations.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "ONE ALGORITHM, MILLIONS OF",
+        "body_text": "One algorithm, millions of anchored expectations.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "AI connection: AI-generated \"market rate\" estimates on job sites set anchors for millions of salary negotiations simultaneously.",
+        "body_text": "One algorithm, millions of anchored expectations.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "ANCHORING",
+        "follow_up_texts": [
+          "The first number in any negotiation isn't information — it's strategy. Recognize the anchor, or you'll negotiate against",
+          "One algorithm, millions of anchored expectations.",
+          "Takeaway: The first number in any negotiation isn't information — it's strategy."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

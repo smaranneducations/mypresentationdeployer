@@ -1,0 +1,156 @@
+{
+  "theme": "technology",
+  "design": {
+    "color_bg_primary": "#050510",
+    "color_accent_1": "#00EEFF",
+    "color_accent_2": "#00FF88",
+    "color_accent_3": "#4488FF",
+    "color_accent_4": "#AA55FF",
+    "gradients": [
+      "linear-gradient(135deg, #050515 0%, #0a1025 100%)",
+      "linear-gradient(135deg, #000a10 0%, #0a2030 50%, #051520 100%)",
+      "linear-gradient(135deg, #050510 0%, #0a0a20 100%)",
+      "linear-gradient(135deg, #000510 0%, #0a1530 100%)"
+    ],
+    "shape_types": [
+      "square",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.3,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      60,
+      100
+    ],
+    "shape_animations": [
+      "rotate",
+      "float",
+      "rotate"
+    ],
+    "shape_anim_speed": [
+      3.0,
+      4.0,
+      2.5
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromRight",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "flicker"
+    ],
+    "text_anim_speed": 0.6,
+    "font_weight_title": 900,
+    "font_weight_body": 600,
+    "letter_spacing": "0.08em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.4,
+    "progress_bar_color": "#00EEFF",
+    "overall_intensity": "sharp"
+  },
+  "duration_seconds": 118,
+  "slide_count": 12,
+  "presentation": {
+    "presentation_title": "The Duck Test",
+    "total_duration_seconds": 118,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The Duck Test",
+        "subtitle": "Pragmatic reasoning.",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "If it looks like a duck, swims like a duck, and quacks like a duck — it's probably a duck.",
+        "body_text": "If a colleague's behavior consistently looks like job-searching — updated LinkedIn, vague calendar blocks, new suits — they're probably job-searching.",
+        "duration": 9
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "\"IF IT LOOKS LIKE",
+        "big_text": "a duck, swims like",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "If a colleague's behavior consistently looks like job-searching — updated LinkedIn, vague",
+          "If a company's financials look fraudulent, they probably are",
+          "AI connection: The Duck Test is surprisingly effective for evaluating AI claims",
+          "If a product is marketed like a scam, priced like a scam,",
+          "Technology doesn't override pattern recognition"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Can You Cut Through The Noise?",
+        "big_text": "SHARP.",
+        "body_text": "One mental tool. Infinite clarity.",
+        "duration": 9
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "IF A COLLEAGUE'S BEHAVIOR",
+        "big_text": "consistently looks like job-se",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "If a company's financials look fraudulent, they probably are.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "Here Is The Point",
+        "emphasis_text": "AI CONNECTION: THE DUCK",
+        "body_text": "AI connection: The Duck Test is surprisingly effective for evaluating AI claims.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Principle",
+        "quote_text": "If a product is marketed like a scam, priced like a scam, and makes promises like a scam — the \"AI-powered\" label doesn't change what it is.",
+        "body_text": "Think about it.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "TECHNOLOGY DOESN'T OVERRIDE PATTERN",
+        "big_text": "recognition.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "\"If it looks like a duck, swims like a duck, and quacks like a duck — it's probably a duck.\" Don't overcomplicate it.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE DUCK TEST",
+        "follow_up_texts": [
+          "Trust your pattern recognition. If something consistently behaves like X, it probably is X. You don't need proof beyond ",
+          "Takeaway: Trust your pattern recognition.",
+          "If something consistently behaves like X, it probably is X."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

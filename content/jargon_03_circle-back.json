@@ -1,0 +1,140 @@
+{
+  "theme": "career",
+  "design": {
+    "color_bg_primary": "#0a080c",
+    "color_accent_1": "#5599FF",
+    "color_accent_2": "#FF8844",
+    "color_accent_3": "#DDDDDD",
+    "color_accent_4": "#44BBAA",
+    "gradients": [
+      "linear-gradient(135deg, #0a0e18 0%, #151e30 100%)",
+      "linear-gradient(135deg, #080a14 0%, #122030 50%, #0e1825 100%)",
+      "linear-gradient(135deg, #0a0c16 0%, #151c2e 100%)",
+      "linear-gradient(135deg, #0c1020 0%, #1a2540 100%)"
+    ],
+    "shape_types": [
+      "square",
+      "triangle",
+      "square"
+    ],
+    "shape_count_per_slide": 2,
+    "shape_opacity": 0.25,
+    "shape_border_width": 4,
+    "shape_size_range": [
+      60,
+      100
+    ],
+    "shape_animations": [
+      "rotate",
+      "bounce"
+    ],
+    "shape_anim_speed": [
+      4.0,
+      3.0
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromRight",
+      "slideFromLeft",
+      "slideFromBottom"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 0.6,
+    "font_weight_title": 900,
+    "font_weight_body": 600,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.4,
+    "progress_bar_color": "#5599FF",
+    "overall_intensity": "energetic"
+  },
+  "duration_seconds": 105,
+  "slide_count": 10,
+  "presentation": {
+    "presentation_title": "Let's circle back on this",
+    "total_duration_seconds": 105,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "Let's circle back on this",
+        "subtitle": "What people think: \"We'll revisit this topic later.\"\nWhat it really means: \"I'm not saying yes...",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "Let's circle back on this",
+        "body_text": "I'm deferring so I can avoid commitment, check with others, or hope you forget.",
+        "duration": 13
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "WHAT PEOPLE THINK: \"WE'LL",
+        "big_text": "revisit this topic later.\"",
+        "duration": 11
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "I'm deferring so I can avoid commitment, check with others, or hope",
+          "It's polite procrastination with a veneer of intention.\" Why it matters: \"Circle",
+          "If you don't own the follow-up, the circle never closes",
+          "The phrase buys time—often indefinitely",
+          "Takeaway: The moment you hear \"circle back,\" put a specific date and"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "What Does It Really Mean?",
+        "big_text": "DECODE.",
+        "body_text": "The words people use reveal what they really mean.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "No date = no intent.",
+        "body_text": "This changes how you see everything.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "NO DATE = NO",
+        "body_text": "No date = no intent.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "No date = no intent.",
+        "body_text": "Remember this.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "I'M DEFERRING SO I",
+        "big_text": "can avoid commitment, check",
+        "duration": 9
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "LET'S CIRCLE BACK ON THIS",
+        "follow_up_texts": [
+          "The moment you hear \"circle back,\" put a specific date and owner in the chat.",
+          "Takeaway: The moment you hear \"circle back,\" put a specific date and owner in the chat.",
+          "No date = no intent."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

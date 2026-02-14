@@ -1,0 +1,4 @@
+Anchoring — Amos Tversky & Daniel Kahneman, 1974.
+The first number you hear becomes your reference point — even if it's completely arbitrary. A car listed at $50,000 feels like a deal at $42,000. But it was always a $38,000 car. The $50K was the anchor. In salary negotiation, whoever says a number first sets the anchor. Every counter-offer orbits that number.
+AI connection: AI-generated "market rate" estimates on job sites set anchors for millions of salary negotiations simultaneously. One algorithm, millions of anchored expectations.
+Takeaway: The first number in any negotiation isn't information — it's strategy. Recognize the anchor, or you'll negotiate against yourself.

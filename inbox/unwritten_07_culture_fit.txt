@@ -1,0 +1,4 @@
+Why "Culture Fit" Is Code for Something Else.
+"Culture fit" sounds reasonable. In practice, it often means: "someone who looks like us, thinks like us, and won't make us uncomfortable." It's the most common reason for rejecting qualified candidates — and the hardest to challenge because it's subjective by design. The vagueness IS the point.
+AI connection: AI hiring tools trained on past "successful hires" encode culture fit biases into the algorithm. If your past hires were all from the same background, the AI learns to replicate that — at scale, invisibly.
+Takeaway: When someone says "not a culture fit," ask them to be specific. What behavior? What value? If they can't articulate it, it's not culture — it's comfort.

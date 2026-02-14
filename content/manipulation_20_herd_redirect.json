@@ -1,0 +1,148 @@
+{
+  "theme": "politics",
+  "design": {
+    "color_bg_primary": "#0a0505",
+    "color_accent_1": "#FF2244",
+    "color_accent_2": "#FFFFFF",
+    "color_accent_3": "#223388",
+    "color_accent_4": "#DDCC00",
+    "gradients": [
+      "linear-gradient(135deg, #120508 0%, #1e0a10 100%)",
+      "linear-gradient(135deg, #0a0005 0%, #1a0510 50%, #12040a 100%)",
+      "linear-gradient(135deg, #0e0408 0%, #1a0a12 100%)",
+      "linear-gradient(135deg, #100610 0%, #200c18 100%)"
+    ],
+    "shape_types": [
+      "triangle",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.35,
+    "shape_border_width": 6,
+    "shape_size_range": [
+      70,
+      110
+    ],
+    "shape_animations": [
+      "rotate",
+      "bounce",
+      "rotate"
+    ],
+    "shape_anim_speed": [
+      2.0,
+      1.5,
+      2.5
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromRight",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "flicker"
+    ],
+    "text_anim_speed": 0.5,
+    "font_weight_title": 900,
+    "font_weight_body": 700,
+    "letter_spacing": "0.12em",
+    "text_transform": "uppercase",
+    "quote_border_width": 10,
+    "transition_speed": 0.3,
+    "progress_bar_color": "#FF2244",
+    "overall_intensity": "intense"
+  },
+  "duration_seconds": 108,
+  "slide_count": 11,
+  "presentation": {
+    "presentation_title": "The Herd Redirect",
+    "total_duration_seconds": 108,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The Herd Redirect",
+        "subtitle": "steering the group by controlling the first mover.",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "suggested responses",
+        "body_text": "They frame what you were about to say before you even think it.",
+        "duration": 8
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "IN MEETINGS, THE FIRST",
+        "big_text": "person to voice an",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "Leaders who speak first don't just share their view — they set",
+          "Everyone who speaks after is responding to that frame",
+          "The same works on social media: the first comment shapes the entire",
+          "AI connection: AI-generated \"suggested responses\" and autocomplete features are the ultimate first",
+          "They frame what you were about to say before you even think"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Are You Being Played?",
+        "big_text": "WATCH.",
+        "body_text": "This tactic is used on you more than you realize.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "Your \"original thought\" was pre-shaped by an algorithm.",
+        "body_text": "This changes how you see everything.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "YOUR \"ORIGINAL THOUGHT\" WAS",
+        "body_text": "Your \"original thought\" was pre-shaped by an algorithm.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "Your \"original thought\" was pre-shaped by an algorithm.",
+        "body_text": "Remember this.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "LEADERS WHO SPEAK FIRST",
+        "big_text": "don't just share their",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "Everyone who speaks after is responding to that frame.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE HERD REDIRECT",
+        "follow_up_texts": [
+          "Be suspicious of the first voice — including your own. If you always agree with whoever speaks first, you're being herde",
+          "Your \"original thought\" was pre-shaped by an algorithm.",
+          "Takeaway: Be suspicious of the first voice — including your own."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

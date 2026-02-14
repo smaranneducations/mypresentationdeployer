@@ -1,0 +1,149 @@
+{
+  "theme": "technology",
+  "design": {
+    "color_bg_primary": "#050510",
+    "color_accent_1": "#00EEFF",
+    "color_accent_2": "#00FF88",
+    "color_accent_3": "#4488FF",
+    "color_accent_4": "#AA55FF",
+    "gradients": [
+      "linear-gradient(135deg, #050515 0%, #0a1025 100%)",
+      "linear-gradient(135deg, #000a10 0%, #0a2030 50%, #051520 100%)",
+      "linear-gradient(135deg, #050510 0%, #0a0a20 100%)",
+      "linear-gradient(135deg, #000510 0%, #0a1530 100%)"
+    ],
+    "shape_types": [
+      "square",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.3,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      60,
+      100
+    ],
+    "shape_animations": [
+      "rotate",
+      "float",
+      "rotate"
+    ],
+    "shape_anim_speed": [
+      3.0,
+      4.0,
+      2.5
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromRight",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "flicker"
+    ],
+    "text_anim_speed": 0.6,
+    "font_weight_title": 900,
+    "font_weight_body": 600,
+    "letter_spacing": "0.08em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.4,
+    "progress_bar_color": "#00EEFF",
+    "overall_intensity": "sharp"
+  },
+  "duration_seconds": 106,
+  "slide_count": 11,
+  "presentation": {
+    "presentation_title": "The Streetlight Effect (Drunkard's Search)",
+    "total_duration_seconds": 106,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The Streetlight Effect (Drunkard's Search)",
+        "subtitle": "Abraham Kaplan, 1964.",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "the light is better here.",
+        "body_text": "Companies survey satisfied customers instead of the ones who left.",
+        "duration": 7
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "A MAN LOSES HIS",
+        "big_text": "keys in a dark",
+        "duration": 8
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "Companies survey satisfied customers instead of the ones who left",
+          "Researchers study what's measurable, not what's important",
+          "AI connection: AI searches where the data is, not where the truth",
+          "If training data has gaps, the model doesn't know what it doesn't",
+          "AI-powered analytics feel comprehensive but only cover the streetlight"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Can You Cut Through The Noise?",
+        "big_text": "SHARP.",
+        "body_text": "One mental tool. Infinite clarity.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "The dark alley — unlabeled data, edge cases, silent users — goes unsearched.",
+        "body_text": "This changes how you see everything.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "THE DARK ALLEY —",
+        "body_text": "The dark alley — unlabeled data, edge cases, silent users — goes unsearched.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "The dark alley — unlabeled data, edge cases, silent users — goes unsearched.",
+        "body_text": "Remember this.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "COMPANIES SURVEY SATISFIED CUSTOMERS",
+        "big_text": "instead of the ones",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "Researchers study what's measurable, not what's important.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE STREETLIGHT EFFECT",
+        "follow_up_texts": [
+          "Ask yourself: am I searching where the answer is, or where the search is easy? The most important insights are usually i",
+          "The dark alley — unlabeled data, edge cases, silent users — goes unsearched.",
+          "Takeaway: Ask yourself: am I searching where the answer is, or where the search is easy?"
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

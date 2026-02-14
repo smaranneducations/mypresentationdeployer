@@ -1,0 +1,134 @@
+{
+  "theme": "philosophy",
+  "design": {
+    "color_bg_primary": "#080508",
+    "color_accent_1": "#BB88FF",
+    "color_accent_2": "#FFD700",
+    "color_accent_3": "#DDDDFF",
+    "color_accent_4": "#8866CC",
+    "gradients": [
+      "linear-gradient(135deg, #0a0510 0%, #15101e 100%)",
+      "linear-gradient(135deg, #080410 0%, #14101e 50%, #0e0a18 100%)",
+      "linear-gradient(135deg, #0a060e 0%, #15101c 100%)",
+      "linear-gradient(135deg, #0c0812 0%, #1a1225 100%)"
+    ],
+    "shape_types": [
+      "circle",
+      "triangle",
+      "circle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.2,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      80,
+      130
+    ],
+    "shape_animations": [
+      "drift",
+      "float",
+      "breathe"
+    ],
+    "shape_anim_speed": [
+      5.0,
+      6.0,
+      7.0
+    ],
+    "text_entry_animations": [
+      "slideFromTop",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 1.0,
+    "font_weight_title": 800,
+    "font_weight_body": 500,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.7,
+    "progress_bar_color": "#BB88FF",
+    "overall_intensity": "contemplative"
+  },
+  "duration_seconds": 94,
+  "slide_count": 9,
+  "presentation": {
+    "presentation_title": "Katha Upanishad 1.3.14",
+    "total_duration_seconds": 94,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "Katha Upanishad 1.3.14",
+        "subtitle": "\"Arise, awake, and stop not until the goal is reached.\"",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "Arise, awake, and stop not until the goal is reached.",
+        "body_text": "Made world-famous by Swami Vivekananda at the Parliament of Religions in Chicago, 1893.",
+        "duration": 13
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "FROM THE KATHA UPANISHAD",
+        "big_text": "one of the principal Upanishads",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "Made world-famous by Swami Vivekananda at the Parliament of Religions in Chicago,",
+          "What it means: Don't wait for permission",
+          "Don't wait for the right moment",
+          "Get up, start moving, and don't stop",
+          "The goal doesn't come to you — you go to it, relentlessly"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Why Does This Still Matter?",
+        "big_text": "TIMELESS.",
+        "body_text": "Written thousands of years ago. Still true today.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "Why it matters today: In a world of infinite distractions, the biggest competitive advantage is simply not stopping.",
+        "body_text": "Most people quit after the first failure.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "HUMAN WILL IS THE",
+        "body_text": "Human will is the one thing no machine can replicate.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "Why it matters today: In a world of infinite distractions, the biggest competitive advantage is simply not stopping.",
+        "body_text": "Most people quit after the first failure.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "KATHA UPANISHAD 1.3.14",
+        "follow_up_texts": [
+          "Motivation is temporary. Discipline fades. But the decision to not stop — that's a choice you make every single",
+          "Takeaway: Motivation is temporary.",
+          "Discipline fades."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

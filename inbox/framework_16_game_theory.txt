@@ -1,0 +1,5 @@
+Game Theory — John von Neumann, John Nash; mid-20th century.
+Model strategic interactions: players, strategies, payoffs. Predict behavior when outcomes depend on others' choices.
+Excels at negotiation, competition, pricing, and any situation where incentives and moves are interdependent.
+Blind spot: Assumes rational actors and known payoffs; real people are emotional and information is incomplete.
+Use when others' responses directly shape your outcome. Don't assume the model is the reality—test and iterate.

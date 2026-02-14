@@ -1,0 +1,3 @@
+Moravec's Paradox — Hans Moravec, 1988.
+What's hard for humans is easy for AI. What's easy for humans is hard for AI. Chess, calculus, data analysis? Easy for machines. Walking across a room, understanding sarcasm, folding laundry? Nearly impossible. We spent millions of years evolving basic motor and social skills. We spent centuries developing abstract reasoning. AI inverts the order.
+Takeaway: If your job is mostly abstract reasoning and pattern matching, AI is coming for it. If your job requires physical presence, emotional intelligence, and nuance — you're harder to replace than you think. Paradoxically, the "simple" skills are the most defensible.

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "description": "Tracks all posted content to prevent duplicates during regeneration",
+  "posts": [
+    {
+      "filename": "wisdom_01_gita_2_47.txt",
+      "category": "wisdom",
+      "theme": "philosophy",
+      "post_id": "urn:li:ugcPost:7428229493200293888",
+      "content_hash": "9229ad74668494ed",
+      "first_line": "Bhagavad Gita 2:47 — \"You have the right to work, but never to the fruit of work. Let not the fruit of action be your motive, nor let your attachment be to inaction.\"",
+      "posted_at": "2026-02-14 01:12:00",
+      "word_count": 188
+    }
+  ],
+  "content_hashes": {
+    "9229ad74668494ed": "wisdom_01_gita_2_47.txt"
+  }
+}

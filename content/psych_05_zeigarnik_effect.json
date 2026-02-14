@@ -1,0 +1,146 @@
+{
+  "theme": "science",
+  "design": {
+    "color_bg_primary": "#060810",
+    "color_accent_1": "#00DDCC",
+    "color_accent_2": "#FFFFFF",
+    "color_accent_3": "#88BBDD",
+    "color_accent_4": "#44DD88",
+    "gradients": [
+      "linear-gradient(135deg, #060a12 0%, #0e1520 100%)",
+      "linear-gradient(135deg, #040810 0%, #0c1520 50%, #081018 100%)",
+      "linear-gradient(135deg, #06080e 0%, #0e121c 100%)",
+      "linear-gradient(135deg, #080c15 0%, #101a28 100%)"
+    ],
+    "shape_types": [
+      "triangle",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.25,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      60,
+      90
+    ],
+    "shape_animations": [
+      "rotate",
+      "rotate",
+      "float"
+    ],
+    "shape_anim_speed": [
+      4.0,
+      5.0,
+      6.0
+    ],
+    "text_entry_animations": [
+      "slideFromTop",
+      "slideFromLeft",
+      "slideFromBottom"
+    ],
+    "text_special_effects": [],
+    "text_anim_speed": 0.7,
+    "font_weight_title": 800,
+    "font_weight_body": 500,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 4,
+    "transition_speed": 0.5,
+    "progress_bar_color": "#00DDCC",
+    "overall_intensity": "precise"
+  },
+  "duration_seconds": 107,
+  "slide_count": 11,
+  "presentation": {
+    "presentation_title": "The Zeigarnik Effect",
+    "total_duration_seconds": 107,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The Zeigarnik Effect",
+        "subtitle": "Bluma Zeigarnik, 1927.",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "open loops",
+        "body_text": "AI connection: This is why infinite social media feeds and autoplay videos are so addictive.",
+        "duration": 7
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "UNFINISHED TASKS HAUNT YOUR",
+        "big_text": "brain more than completed",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "That half-done email",
+          "The open project",
+          "The conversation you didn't finish",
+          "Your brain treats incomplete tasks as \"open loops\" and keeps them running",
+          "AI connection: This is why infinite social media feeds and autoplay videos"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Why Do You Do This?",
+        "big_text": "WHY?",
+        "body_text": "Your brain has a pattern you've never noticed.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "There's always an unfinished loop — one more video, one more post.",
+        "body_text": "AI-optimized content is designed to never give you closure.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "AI-OPTIMIZED CONTENT IS DESIGNED",
+        "body_text": "AI-optimized content is designed to never give you closure.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "There's always an unfinished loop — one more video, one more post.",
+        "body_text": "AI-optimized content is designed to never give you closure.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "THAT HALF-DONE EMAIL.",
+        "big_text": "Look again.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "The open project.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE ZEIGARNIK EFFECT",
+        "follow_up_texts": [
+          "Close your loops. Write it down, finish it, or consciously decide to drop it. An \"open loop\" you've intentionally closed",
+          "Write it down, finish it, or consciously decide to drop it.",
+          "An \"open loop\" you've intentionally closed stops consuming mental bandwidth."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

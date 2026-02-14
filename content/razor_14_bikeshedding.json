@@ -1,0 +1,149 @@
+{
+  "theme": "technology",
+  "design": {
+    "color_bg_primary": "#050510",
+    "color_accent_1": "#00EEFF",
+    "color_accent_2": "#00FF88",
+    "color_accent_3": "#4488FF",
+    "color_accent_4": "#AA55FF",
+    "gradients": [
+      "linear-gradient(135deg, #050515 0%, #0a1025 100%)",
+      "linear-gradient(135deg, #000a10 0%, #0a2030 50%, #051520 100%)",
+      "linear-gradient(135deg, #050510 0%, #0a0a20 100%)",
+      "linear-gradient(135deg, #000510 0%, #0a1530 100%)"
+    ],
+    "shape_types": [
+      "square",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.3,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      60,
+      100
+    ],
+    "shape_animations": [
+      "rotate",
+      "float",
+      "rotate"
+    ],
+    "shape_anim_speed": [
+      3.0,
+      4.0,
+      2.5
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromRight",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "flicker"
+    ],
+    "text_anim_speed": 0.6,
+    "font_weight_title": 900,
+    "font_weight_body": 600,
+    "letter_spacing": "0.08em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.4,
+    "progress_bar_color": "#00EEFF",
+    "overall_intensity": "sharp"
+  },
+  "duration_seconds": 106,
+  "slide_count": 11,
+  "presentation": {
+    "presentation_title": "The Law of Triviality (Bikeshedding)",
+    "total_duration_seconds": 106,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The Law of Triviality (Bikeshedding)",
+        "subtitle": "C. Northcote Parkinson, 1957.",
+        "duration": 7
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "A COMMITTEE WILL SPEND",
+        "big_text": "more time debating the",
+        "duration": 6
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "Everyone can have an opinion on paint colors",
+          "Few can contribute to reactor design",
+          "The simpler the topic, the more people weigh in",
+          "The more complex, the fewer speak up — even if the stakes",
+          "AI connection: AI strategy meetings are bikeshedding factories"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Can You Cut Through The Noise?",
+        "big_text": "SHARP.",
+        "body_text": "One mental tool. Infinite clarity.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "Teams spend hours debating which chatbot name to use while spending 10 minutes on data governance.",
+        "body_text": "The trivial feels accessible; the critical feels intimidating.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "THE TRIVIAL FEELS ACCESSIBLE;",
+        "body_text": "The trivial feels accessible; the critical feels intimidating.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "Teams spend hours debating which chatbot name to use while spending 10 minutes on data governance.",
+        "body_text": "The trivial feels accessible; the critical feels intimidating.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "EVERYONE CAN HAVE AN",
+        "big_text": "opinion on paint colors.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "Few can contribute to reactor design.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "Here Is The Point",
+        "emphasis_text": "THE SIMPLER THE TOPIC,",
+        "body_text": "The simpler the topic, the more people weigh in.",
+        "duration": 9
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE LAW OF TRIVIALITY",
+        "follow_up_texts": [
+          "When a discussion gets more heated about a minor detail than a major one — that's bikeshedding. Name it. Redirect. The a",
+          "The trivial feels accessible; the critical feels intimidating.",
+          "Takeaway: When a discussion gets more heated about a minor detail than a major one — that's bikeshedding."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

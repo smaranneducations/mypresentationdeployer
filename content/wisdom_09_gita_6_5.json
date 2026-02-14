@@ -1,0 +1,148 @@
+{
+  "theme": "philosophy",
+  "design": {
+    "color_bg_primary": "#080508",
+    "color_accent_1": "#BB88FF",
+    "color_accent_2": "#FFD700",
+    "color_accent_3": "#DDDDFF",
+    "color_accent_4": "#8866CC",
+    "gradients": [
+      "linear-gradient(135deg, #0a0510 0%, #15101e 100%)",
+      "linear-gradient(135deg, #080410 0%, #14101e 50%, #0e0a18 100%)",
+      "linear-gradient(135deg, #0a060e 0%, #15101c 100%)",
+      "linear-gradient(135deg, #0c0812 0%, #1a1225 100%)"
+    ],
+    "shape_types": [
+      "circle",
+      "triangle",
+      "circle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.2,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      80,
+      130
+    ],
+    "shape_animations": [
+      "drift",
+      "float",
+      "breathe"
+    ],
+    "shape_anim_speed": [
+      5.0,
+      6.0,
+      7.0
+    ],
+    "text_entry_animations": [
+      "slideFromTop",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 1.0,
+    "font_weight_title": 800,
+    "font_weight_body": 500,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.7,
+    "progress_bar_color": "#BB88FF",
+    "overall_intensity": "contemplative"
+  },
+  "duration_seconds": 106,
+  "slide_count": 11,
+  "presentation": {
+    "presentation_title": "Bhagavad Gita 6:5",
+    "total_duration_seconds": 106,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "Bhagavad Gita 6:5",
+        "subtitle": "\"Elevate yourself through the power of your mind, and not degrade yourself, for the mind can be...",
+        "duration": 7
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "KRISHNA TEACHING ARJUNA ABOUT THE",
+        "big_text": "that the same mind that",
+        "duration": 6
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "What it means: Your mind is not neutral",
+          "It's either working for you or against you",
+          "An undisciplined mind creates anxiety, doubt, and self-sabotage",
+          "A disciplined mind creates clarity, focus, and resilience",
+          "You are responsible for which one you cultivate"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Why Does This Still Matter?",
+        "big_text": "TIMELESS.",
+        "body_text": "Written thousands of years ago. Still true today.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "Why it matters today: Mental health, focus, and cognitive discipline are the most undervalued professional skills.",
+        "body_text": "The person who controls their mind — who can focus in chaos, stay calm under pressure, and think clearly when others panic — has the ultimate competit",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "NO AI TRAINING CAN",
+        "body_text": "No AI training can replicate self-mastery.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "Why it matters today: Mental health, focus, and cognitive discipline are the most undervalued professional skills.",
+        "body_text": "The person who controls their mind — who can focus in chaos, stay calm under pressure, and think clearly when others panic — has the ultimate competit",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "WHAT IT MEANS",
+        "big_text": "Your mind is not neutral",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "It's either working for you or against you.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "Here Is The Point",
+        "emphasis_text": "AN UNDISCIPLINED MIND CREATES",
+        "body_text": "An undisciplined mind creates anxiety, doubt, and self-sabotage.",
+        "duration": 9
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "BHAGAVAD GITA 6:5",
+        "follow_up_texts": [
+          "Your biggest opponent is not your competitor. It's your own undisciplined mind. Train it like your career depends on it",
+          "Takeaway: Your biggest opponent is not your competitor.",
+          "It's your own undisciplined mind."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

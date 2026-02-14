@@ -1,0 +1,5 @@
+Bayesian Thinking — Thomas Bayes (18th century); central to modern stats and ML.
+Update your beliefs with new evidence: prior → likelihood → posterior. Probability as degree of belief.
+Excels at decision-making under uncertainty and avoiding both overconfidence and under-updating.
+Blind spot: Priors can be wrong or biased; garbage in, garbage out. Not everything is easily quantifiable.
+Use when you have data and need to revise estimates. Don't pretend precise numbers when beliefs are vague.

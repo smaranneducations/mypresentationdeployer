@@ -1,0 +1,141 @@
+{
+  "theme": "philosophy",
+  "design": {
+    "color_bg_primary": "#080508",
+    "color_accent_1": "#BB88FF",
+    "color_accent_2": "#FFD700",
+    "color_accent_3": "#DDDDFF",
+    "color_accent_4": "#8866CC",
+    "gradients": [
+      "linear-gradient(135deg, #0a0510 0%, #15101e 100%)",
+      "linear-gradient(135deg, #080410 0%, #14101e 50%, #0e0a18 100%)",
+      "linear-gradient(135deg, #0a060e 0%, #15101c 100%)",
+      "linear-gradient(135deg, #0c0812 0%, #1a1225 100%)"
+    ],
+    "shape_types": [
+      "circle",
+      "triangle",
+      "circle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.2,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      80,
+      130
+    ],
+    "shape_animations": [
+      "drift",
+      "float",
+      "breathe"
+    ],
+    "shape_anim_speed": [
+      5.0,
+      6.0,
+      7.0
+    ],
+    "text_entry_animations": [
+      "slideFromTop",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 1.0,
+    "font_weight_title": 800,
+    "font_weight_body": 500,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.7,
+    "progress_bar_color": "#BB88FF",
+    "overall_intensity": "contemplative"
+  },
+  "duration_seconds": 103,
+  "slide_count": 10,
+  "presentation": {
+    "presentation_title": "Mundaka Upanishad 3.2.4",
+    "total_duration_seconds": 103,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "Mundaka Upanishad 3.2.4",
+        "subtitle": "\"This Self cannot be attained by the weak, nor by the careless, nor by those practicing wrong...",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "Wrong austerity",
+        "body_text": "For humans, it's grinding on the wrong goal.",
+        "duration": 13
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "FROM THE MUNDAKA UPANISHAD",
+        "big_text": "one of the principal Upanishads",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "What it means: Self-knowledge and mastery are not given to the lazy,",
+          "Only disciplined, correctly-directed effort leads to truth",
+          "Hard work alone isn't enough — it must be the RIGHT work",
+          "Why it matters today: Hustle culture glorifies being busy",
+          "But being busy in the wrong direction is worse than doing nothing"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Why Does This Still Matter?",
+        "big_text": "TIMELESS.",
+        "body_text": "Written thousands of years ago. Still true today.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "The Upanishad says it directly: wrong austerity (wrong effort) doesn't count.",
+        "body_text": "Right effort, right direction, right discipline — that's what wins.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "BOTH WASTE EVERYTHING.",
+        "body_text": "Both waste everything.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "The Upanishad says it directly: wrong austerity (wrong effort) doesn't count.",
+        "body_text": "Right effort, right direction, right discipline — that's what wins.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "WHAT IT MEANS",
+        "big_text": "Self",
+        "duration": 9
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "MUNDAKA UPANISHAD 3.2.4",
+        "follow_up_texts": [
+          "Don't just work hard. Work right. The direction of your effort matters more than the intensity.",
+          "Takeaway: Don't just work hard.",
+          "Work right."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

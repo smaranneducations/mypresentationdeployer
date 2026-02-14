@@ -1,0 +1,148 @@
+{
+  "theme": "politics",
+  "design": {
+    "color_bg_primary": "#0a0505",
+    "color_accent_1": "#FF2244",
+    "color_accent_2": "#FFFFFF",
+    "color_accent_3": "#223388",
+    "color_accent_4": "#DDCC00",
+    "gradients": [
+      "linear-gradient(135deg, #120508 0%, #1e0a10 100%)",
+      "linear-gradient(135deg, #0a0005 0%, #1a0510 50%, #12040a 100%)",
+      "linear-gradient(135deg, #0e0408 0%, #1a0a12 100%)",
+      "linear-gradient(135deg, #100610 0%, #200c18 100%)"
+    ],
+    "shape_types": [
+      "triangle",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.35,
+    "shape_border_width": 6,
+    "shape_size_range": [
+      70,
+      110
+    ],
+    "shape_animations": [
+      "rotate",
+      "bounce",
+      "rotate"
+    ],
+    "shape_anim_speed": [
+      2.0,
+      1.5,
+      2.5
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromRight",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "flicker"
+    ],
+    "text_anim_speed": 0.5,
+    "font_weight_title": 900,
+    "font_weight_body": 700,
+    "letter_spacing": "0.12em",
+    "text_transform": "uppercase",
+    "quote_border_width": 10,
+    "transition_speed": 0.3,
+    "progress_bar_color": "#FF2244",
+    "overall_intensity": "intense"
+  },
+  "duration_seconds": 112,
+  "slide_count": 11,
+  "presentation": {
+    "presentation_title": "The Reciprocity Trap",
+    "total_duration_seconds": 112,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The Reciprocity Trap",
+        "subtitle": "Marcel Mauss (1925); Cialdini (1984).",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "free advice",
+        "body_text": "You feel grateful, then you sign up for the paid tier.",
+        "duration": 12
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "GIVE SOMEONE SOMETHING —",
+        "big_text": "anything — and they",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "A free sample at the grocery store",
+          "A LinkedIn connection who shares your post, then DMs asking for a",
+          "A vendor who takes you to dinner before the contract negotiation",
+          "The gift was never free",
+          "It was an invoice with a delayed due date"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Are You Being Played?",
+        "big_text": "WATCH.",
+        "body_text": "This tactic is used on you more than you realize.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "AI connection: AI chatbots that give \"free advice\" or \"free analysis\" are deploying reciprocity.",
+        "body_text": "You feel grateful, then you sign up for the paid tier.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "YOU FEEL GRATEFUL, THEN",
+        "body_text": "You feel grateful, then you sign up for the paid tier.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "AI connection: AI chatbots that give \"free advice\" or \"free analysis\" are deploying reciprocity.",
+        "body_text": "You feel grateful, then you sign up for the paid tier.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "A FREE SAMPLE AT",
+        "big_text": "the grocery store.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "A LinkedIn connection who shares your post, then DMs asking for a favor.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE RECIPROCITY TRAP",
+        "follow_up_texts": [
+          "Free is never free. When someone gives you something unsolicited, ask: what will they ask for in return?",
+          "You feel grateful, then you sign up for the paid tier.",
+          "Takeaway: Free is never free."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

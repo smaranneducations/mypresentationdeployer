@@ -1,0 +1,4 @@
+Buridan's Donkey — Jean Buridan, 14th century.
+A donkey standing exactly between two identical bales of hay starves to death because it can't choose. Perfect rationality with equal options produces paralysis. When two choices are equally good, the optimal strategy is to just PICK ONE — because the cost of indecision exceeds the difference between the options.
+AI connection: AI systems with equal-probability outputs often "hallucinate" or produce garbage — because they're the digital Buridan's donkey, unable to choose between equally weighted options. Adding a tiny random nudge (temperature) fixes this. Humans need the same thing.
+Takeaway: When stuck between two equal options, flip a coin. Literally. The cost of choosing "wrong" between two good options is almost always less than the cost of not choosing at all.

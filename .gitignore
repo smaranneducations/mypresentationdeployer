@@ -1,0 +1,45 @@
+# ── Secrets (NEVER commit) ──
+.env
+*.env
+.env.*
+credentials.json
+
+# ── Generated output (large files, recreated at runtime) ──
+output/
+*.mp4
+*.webm
+*.wav
+
+# ── Processed content (moved here after posting) ──
+processed/
+
+# ── Archived content ──
+inbox_archived/
+
+# ── Python cache ──
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# ── IDE / editor ──
+.vscode/
+.cursor/
+.idea/
+*.swp
+*.swo
+
+# ── OS files ──
+Thumbs.db
+.DS_Store
+
+# ── Logs (contain post IDs, not sensitive but noisy) ──
+auto_post.log
+
+# ── Temporary scripts ──
+test_*.py
+generate_*.py
+regen_*.py
+gen_*.py

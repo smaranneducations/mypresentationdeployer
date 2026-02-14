@@ -1,0 +1,141 @@
+{
+  "theme": "philosophy",
+  "design": {
+    "color_bg_primary": "#080508",
+    "color_accent_1": "#BB88FF",
+    "color_accent_2": "#FFD700",
+    "color_accent_3": "#DDDDFF",
+    "color_accent_4": "#8866CC",
+    "gradients": [
+      "linear-gradient(135deg, #0a0510 0%, #15101e 100%)",
+      "linear-gradient(135deg, #080410 0%, #14101e 50%, #0e0a18 100%)",
+      "linear-gradient(135deg, #0a060e 0%, #15101c 100%)",
+      "linear-gradient(135deg, #0c0812 0%, #1a1225 100%)"
+    ],
+    "shape_types": [
+      "circle",
+      "triangle",
+      "circle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.2,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      80,
+      130
+    ],
+    "shape_animations": [
+      "float",
+      "float",
+      "float"
+    ],
+    "shape_anim_speed": [
+      5.0,
+      6.0,
+      7.0
+    ],
+    "text_entry_animations": [
+      "slideFromTop",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 1.0,
+    "font_weight_title": 800,
+    "font_weight_body": 500,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.7,
+    "progress_bar_color": "#BB88FF",
+    "overall_intensity": "contemplative"
+  },
+  "duration_seconds": 96,
+  "slide_count": 10,
+  "presentation": {
+    "presentation_title": "CONFIRMATION BIAS",
+    "total_duration_seconds": 96,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "CONFIRMATION BIAS",
+        "subtitle": "Only seeking evidence that supports your existing belief.",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "What would change my mind?",
+        "body_text": "Takeaway: We do this all the time.",
+        "duration": 7
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "YOU'VE DECIDED A COWORKER IS DIFFICULT",
+        "big_text": "Look again.",
+        "duration": 8
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "You notice every time they're short with someone",
+          "You overlook the times they're helpful",
+          "We seek, notice, and remember what fits",
+          "We dismiss or forget what doesn't",
+          "Our feeds, our friends, and our choices reinforce what we already think"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Do You Fall For This?",
+        "big_text": "THINK.",
+        "body_text": "This logical trap is everywhere — and you don't see it.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "We feel more certain — not more correct.",
+        "body_text": "It's the engine of echo chambers and stubborn wrongness.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "YOUR BRAIN IS A",
+        "body_text": "Your brain is a lawyer for your beliefs.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "We feel more certain — not more correct.",
+        "body_text": "It's the engine of echo chambers and stubborn wrongness.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "YOU NOTICE EVERY TIME",
+        "big_text": "they're short with someone.",
+        "duration": 9
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "CONFIRMATION BIAS",
+        "follow_up_texts": [
+          "We do this all the time.",
+          "Takeaway: We do this all the time.",
+          "Your brain is a lawyer for your beliefs."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+The Cobra Effect — Colonial India.
+The British government offered a bounty for dead cobras to reduce the snake population. People started breeding cobras to collect bounties. When the government scrapped the program, breeders released the cobras. Population increased. The incentive created the exact opposite of the intended outcome.
+AI connection: AI reward functions face this constantly. Optimize an AI to maximize "engagement"? It learns to show outrage content. Optimize for "time on site"? It creates addiction loops. The metric is hit; the actual goal is missed. Every AI system is a potential cobra effect.
+Takeaway: Before creating an incentive, ask: how could someone game this? If gaming is easier than performing, the incentive will backfire. Every. Single. Time.

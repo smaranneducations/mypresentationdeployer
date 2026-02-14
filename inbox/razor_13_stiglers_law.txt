@@ -1,0 +1,4 @@
+Stigler's Law — Stephen Stigler, 1980.
+"No scientific discovery is named after its original discoverer." Pythagoras didn't discover the Pythagorean theorem. Fibonacci didn't invent the Fibonacci sequence. Halley didn't discover Halley's comet first. The person who popularizes gets the credit; the person who discovered it gets forgotten.
+AI connection: In the AI world: transformers weren't "invented" by Google — the attention mechanism builds on decades of prior work. GPT stands on the shoulders of researchers who never got a headline. Stigler's Law is everywhere in tech.
+Takeaway: Credit and discovery are different things. The person who gets famous for an idea is rarely the person who had it first. Be the person who ships AND credits.

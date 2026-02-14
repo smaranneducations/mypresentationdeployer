@@ -1,0 +1,4 @@
+The Decoy Effect — Joel Huber, 1982.
+Add a third option that nobody would choose, and it makes one of the other two look like a bargain. Small popcorn: $4. Large: $8. Nobody buys the large. Add a medium for $7.50? Now the large "only costs 50 cents more" and sales spike. The medium was never meant to sell. It was the decoy.
+AI connection: AI-powered pricing engines deploy decoys dynamically. They A/B test which fake option makes you spend the most.
+Takeaway: When you see three options and one seems obviously bad — that's the decoy. Someone designed it to push you toward the expensive choice.

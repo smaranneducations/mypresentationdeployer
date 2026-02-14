@@ -1,0 +1,5 @@
+The Pareto Principle (80/20) — Vilfredo Pareto, early 20th century.
+Roughly 80% of outcomes come from 20% of causes. Focus on the vital few.
+Excels at resource allocation: find the 20% of customers, features, or efforts that drive most value.
+Weakness: The split isn't always 80/20; misapplied it can justify ignoring the "long tail" or systemic issues.
+Use when you need leverage and focus. Avoid when the many small things collectively matter (e.g. culture, safety).

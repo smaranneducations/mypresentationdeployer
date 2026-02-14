@@ -1,0 +1,146 @@
+{
+  "theme": "business",
+  "design": {
+    "color_bg_primary": "#08080E",
+    "color_accent_1": "#4488FF",
+    "color_accent_2": "#FFD700",
+    "color_accent_3": "#FFFFFF",
+    "color_accent_4": "#88AACC",
+    "gradients": [
+      "linear-gradient(135deg, #0a1020 0%, #152035 100%)",
+      "linear-gradient(135deg, #080e1a 0%, #152540 50%, #101c30 100%)",
+      "linear-gradient(135deg, #0a0f18 0%, #151e2e 100%)",
+      "linear-gradient(135deg, #0c1525 0%, #1a2a48 100%)"
+    ],
+    "shape_types": [
+      "square",
+      "square",
+      "square"
+    ],
+    "shape_count_per_slide": 2,
+    "shape_opacity": 0.2,
+    "shape_border_width": 4,
+    "shape_size_range": [
+      70,
+      100
+    ],
+    "shape_animations": [
+      "rotate",
+      "float"
+    ],
+    "shape_anim_speed": [
+      5.0,
+      6.0
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromLeft",
+      "slideFromBottom"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 0.7,
+    "font_weight_title": 900,
+    "font_weight_body": 600,
+    "letter_spacing": "0.08em",
+    "text_transform": "uppercase",
+    "quote_border_width": 8,
+    "transition_speed": 0.5,
+    "progress_bar_color": "#4488FF",
+    "overall_intensity": "bold"
+  },
+  "duration_seconds": 112,
+  "slide_count": 11,
+  "presentation": {
+    "presentation_title": "What 360 Feedback Actually Measures",
+    "total_duration_seconds": 112,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "What 360 Feedback Actually Measures",
+        "subtitle": "It doesn't measure performance. It measures popularity and political safety. Your peers rate you...",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "sentiment patterns",
+        "body_text": "Takeaway: 360 feedback is a social thermometer, not a performance metric.",
+        "duration": 13
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "IT DOESN'T MEASURE PERFORMANCE",
+        "big_text": "Look again.",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "It measures popularity and political safety",
+          "Your peers rate you based on how you make them feel, not",
+          "Your manager rates you based on how manageable you are",
+          "The system rewards agreeableness and punishes anyone who challenges the status quo",
+          "AI connection: Companies are now using AI to analyze 360 feedback at"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Did Anyone Tell You This?",
+        "big_text": "NO.",
+        "body_text": "Nobody tells you the real rules. Until now.",
+        "duration": 9
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "IT MEASURES POPULARITY AND",
+        "big_text": "political safety.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "Your peers rate you based on how you make them feel, not how well you do your job.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "Here Is The Point",
+        "emphasis_text": "YOUR MANAGER RATES YOU",
+        "body_text": "Your manager rates you based on how manageable you are.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Principle",
+        "quote_text": "The system rewards agreeableness and punishes anyone who challenges the status quo.",
+        "body_text": "Think about it.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "AI CONNECTION: COMPANIES ARE",
+        "big_text": "now using AI to",
+        "duration": 9
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "WHAT",
+        "follow_up_texts": [
+          "360 feedback is a social thermometer, not a performance metric. Use it to understand how you're perceived, not how you'r",
+          "Takeaway: 360 feedback is a social thermometer, not a performance metric.",
+          "Use it to understand how you're perceived, not how you're performing."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "theme": "science",
+  "design": {
+    "color_bg_primary": "#060810",
+    "color_accent_1": "#00DDCC",
+    "color_accent_2": "#FFFFFF",
+    "color_accent_3": "#88BBDD",
+    "color_accent_4": "#44DD88",
+    "gradients": [
+      "linear-gradient(135deg, #060a12 0%, #0e1520 100%)",
+      "linear-gradient(135deg, #040810 0%, #0c1520 50%, #081018 100%)",
+      "linear-gradient(135deg, #06080e 0%, #0e121c 100%)",
+      "linear-gradient(135deg, #080c15 0%, #101a28 100%)"
+    ],
+    "shape_types": [
+      "triangle",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.25,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      60,
+      90
+    ],
+    "shape_animations": [
+      "rotate",
+      "rotate",
+      "float"
+    ],
+    "shape_anim_speed": [
+      4.0,
+      5.0,
+      6.0
+    ],
+    "text_entry_animations": [
+      "slideFromTop",
+      "slideFromLeft",
+      "slideFromBottom"
+    ],
+    "text_special_effects": [],
+    "text_anim_speed": 0.7,
+    "font_weight_title": 800,
+    "font_weight_body": 500,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 4,
+    "transition_speed": 0.5,
+    "progress_bar_color": "#00DDCC",
+    "overall_intensity": "precise"
+  },
+  "duration_seconds": 102,
+  "slide_count": 10,
+  "presentation": {
+    "presentation_title": "The Bystander Effect",
+    "total_duration_seconds": 102,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The Bystander Effect",
+        "subtitle": "Darley & Latane, 1968.",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "Someone should fix this",
+        "body_text": "Diffusion of responsibility makes crowds passive.",
+        "duration": 12
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "THE MORE PEOPLE PRESENT",
+        "big_text": "the less likely anyone",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "Everyone assumes someone else will act. 38 witnesses watched Kitty Genovese get",
+          "In meetings: \"Someone should fix this\" means nobody will",
+          "Diffusion of responsibility makes crowds passive",
+          "AI connection: AI-generated alerts face the same problem",
+          "When a monitoring tool sends an alert to 15 people, everyone assumes"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Why Do You Do This?",
+        "big_text": "WHY?",
+        "body_text": "Your brain has a pattern you've never noticed.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "The more recipients, the less accountability.",
+        "body_text": "AI amplifies the bystander effect.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "AI AMPLIFIES THE BYSTANDER",
+        "body_text": "AI amplifies the bystander effect.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "The more recipients, the less accountability.",
+        "body_text": "AI amplifies the bystander effect.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "EVERYONE ASSUMES SOMEONE ELSE",
+        "big_text": "will act. 38 witnesses",
+        "duration": 9
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE BYSTANDER EFFECT",
+        "follow_up_texts": [
+          "Never say \"someone should.\" Name a person. Set a deadline. The bystander effect is broken the moment one specific person",
+          "Takeaway: Never say \"someone should.\" Name a person.",
+          "Set a deadline."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

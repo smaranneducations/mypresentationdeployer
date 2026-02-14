@@ -1,0 +1,4 @@
+The Bystander Effect — Darley & Latane, 1968.
+The more people present, the less likely anyone is to help. Everyone assumes someone else will act. 38 witnesses watched Kitty Genovese get attacked — nobody called the police. In meetings: "Someone should fix this" means nobody will. Diffusion of responsibility makes crowds passive.
+AI connection: AI-generated alerts face the same problem. When a monitoring tool sends an alert to 15 people, everyone assumes someone else is handling it. The more recipients, the less accountability. AI amplifies the bystander effect.
+Takeaway: Never say "someone should." Name a person. Set a deadline. The bystander effect is broken the moment one specific person is made responsible.

@@ -1,0 +1,5 @@
+The Five Whys — Sakichi Toyoda / Toyota Production System.
+Ask "why?" repeatedly (about five times) to move from symptom to root cause.
+Top for operational and quality issues: cheap, fast, and often surfaces process or system failure.
+Blind spot: Single causal chains are a simplification; real roots can be multiple or nonlinear.
+Use for incidents, defects, and recurring problems. Not for deep research where "why" has many valid answers.

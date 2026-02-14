@@ -1,0 +1,5 @@
+Design Thinking — IDEO / Tim Brown; roots in human-centered design (1960s onward).
+Empathize, define, ideate, prototype, test—human needs first, then solutions.
+Excels at innovation where user behavior and desirability are unknowns; reduces "we built it, nobody came."
+Blind spot: Can be slow and workshop-heavy; not every problem needs full empathy sprints.
+Use for product and service innovation with real users. Skip for well-defined technical or process problems.

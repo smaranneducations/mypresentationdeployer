@@ -1,0 +1,4 @@
+The Halo Effect — Edward Thorndike, 1920.
+If someone is attractive, we assume they're also smart, trustworthy, and competent. One positive trait creates a "halo" that colors everything else. Good-looking candidates get hired faster. Confident speakers are assumed to be right. A polished website makes the product seem better. One trait radiates across all judgments.
+AI connection: AI models have their own halo effect. If an AI gives you one impressive answer, you trust ALL its future answers — even in domains it was never trained on. The first impression becomes a blanket assumption of competence.
+Takeaway: Separate traits. Being good at one thing doesn't make someone good at everything. Judge each claim, each skill, each output independently.

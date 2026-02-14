@@ -1,0 +1,4 @@
+Brandolini's Law (The Bullshit Asymmetry Principle) — Alberto Brandolini, 2013.
+"The amount of energy needed to refute bullshit is an order of magnitude bigger than the energy needed to produce it." One sentence of nonsense takes 10 paragraphs to debunk. A 5-second false claim requires a 5-minute fact-check. The liar always has the advantage of speed.
+AI connection: Generative AI is a Brandolini accelerator. One person can now produce bullshit at the speed of light — fake articles, fake studies, fake reviews — and the fact-checkers can't keep up. The asymmetry just went from 10:1 to 1000:1.
+Takeaway: Don't try to debunk everything. Focus on what matters. And be deeply suspicious of confident claims that are easy to make and hard to verify. The ease of the claim is inversely proportional to its reliability.

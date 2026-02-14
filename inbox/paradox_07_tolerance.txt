@@ -1,0 +1,4 @@
+The Paradox of Tolerance — Karl Popper, 1945.
+A tolerant society that tolerates intolerance will eventually be destroyed by the intolerant. Unlimited tolerance leads to the disappearance of tolerance. You must be intolerant of intolerance to preserve tolerance. It sounds contradictory — but that's what makes it a paradox.
+AI connection: Content moderation AI faces this paradox daily. Should a platform tolerate "free speech" that promotes intolerance? Every algorithm that moderates content is making Popper's tradeoff in milliseconds, billions of times a day.
+Takeaway: "Open-mindedness" has a boundary. Being tolerant doesn't mean accepting everything — it means having the courage to draw lines when core values are at stake.

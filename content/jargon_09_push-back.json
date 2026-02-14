@@ -1,0 +1,138 @@
+{
+  "theme": "career",
+  "design": {
+    "color_bg_primary": "#0a080c",
+    "color_accent_1": "#5599FF",
+    "color_accent_2": "#FF8844",
+    "color_accent_3": "#DDDDDD",
+    "color_accent_4": "#44BBAA",
+    "gradients": [
+      "linear-gradient(135deg, #0a0e18 0%, #151e30 100%)",
+      "linear-gradient(135deg, #080a14 0%, #122030 50%, #0e1825 100%)",
+      "linear-gradient(135deg, #0a0c16 0%, #151c2e 100%)",
+      "linear-gradient(135deg, #0c1020 0%, #1a2540 100%)"
+    ],
+    "shape_types": [
+      "square",
+      "triangle",
+      "square"
+    ],
+    "shape_count_per_slide": 2,
+    "shape_opacity": 0.25,
+    "shape_border_width": 4,
+    "shape_size_range": [
+      60,
+      100
+    ],
+    "shape_animations": [
+      "rotate",
+      "bounce"
+    ],
+    "shape_anim_speed": [
+      4.0,
+      3.0
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromRight",
+      "slideFromLeft",
+      "slideFromBottom"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 0.6,
+    "font_weight_title": 900,
+    "font_weight_body": 600,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.4,
+    "progress_bar_color": "#5599FF",
+    "overall_intensity": "energetic"
+  },
+  "duration_seconds": 102,
+  "slide_count": 10,
+  "presentation": {
+    "presentation_title": "Let me push back on that",
+    "total_duration_seconds": 102,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "Let me push back on that",
+        "subtitle": "What people think: \"They're disagreeing and want a healthy debate.\"\nWhat it really means: \"I...",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "Let me push back on that",
+        "body_text": "It can be genuine critique—or it can be power play: I'm senior enough to 'push back' and expect you to yield.\" Why it matters: \"Push back\" is framed a",
+        "duration": 12
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "WHAT PEOPLE THINK: \"THEY'RE",
+        "big_text": "disagreeing and want a",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "It can be genuine critique—or it can be power play: I'm senior",
+          "From a peer it's often debate; from a superior it's often a",
+          "Takeaway: Don't confuse \"push back\" with \"let's discuss.\" If someone above you"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "What Does It Really Mean?",
+        "big_text": "DECODE.",
+        "body_text": "The words people use reveal what they really mean.",
+        "duration": 9
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "IT CAN BE GENUINE",
+        "big_text": "critique—or it can be",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "From a peer it's often debate; from a superior it's often a directive in disguise.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "Here Is The Point",
+        "emphasis_text": "TAKEAWAY: DON'T CONFUSE \"PUSH",
+        "body_text": "Takeaway: Don't confuse \"push back\" with \"let's discuss.\" If someone above you pushes back, read whether they want your counter or your compliance.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Principle",
+        "quote_text": "What people think: \"They're disagreeing and want a healthy debate.\" What it really means: \"I disagree and I'm claiming the floor to say why.",
+        "body_text": "Think about it.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "LET ME PUSH BACK ON THAT",
+        "follow_up_texts": [
+          "Don't confuse \"push back\" with \"let's discuss.\" If someone above you pushes back, read whether they want your counter or",
+          "From a peer it's often debate; from a superior it's often a directive in disguise.",
+          "Sometimes the push is the decision."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

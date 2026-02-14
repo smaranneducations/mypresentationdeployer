@@ -1,0 +1,4 @@
+The Duck Test — Pragmatic reasoning.
+"If it looks like a duck, swims like a duck, and quacks like a duck — it's probably a duck." Don't overcomplicate it. If a colleague's behavior consistently looks like job-searching — updated LinkedIn, vague calendar blocks, new suits — they're probably job-searching. If a company's financials look fraudulent, they probably are.
+AI connection: The Duck Test is surprisingly effective for evaluating AI claims. If a product is marketed like a scam, priced like a scam, and makes promises like a scam — the "AI-powered" label doesn't change what it is. Technology doesn't override pattern recognition.
+Takeaway: Trust your pattern recognition. If something consistently behaves like X, it probably is X. You don't need proof beyond reasonable doubt for everyday judgment calls.

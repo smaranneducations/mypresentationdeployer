@@ -1,0 +1,4 @@
+Decision Fatigue — Roy Baumeister.
+Every decision you make depletes a finite resource. By the end of the day, your judgment is measurably worse. Judges grant more parole after lunch than before. CEOs make worse calls in afternoon meetings. Your willpower is a battery, and every choice — from what to eat to which email to answer — drains it.
+AI connection: AI decision-support tools can combat this by handling routine decisions automatically. But there's a trap: if AI makes all your easy decisions, you're left with only the hard ones — which means your remaining decision quality may actually DROP because there's no easy "warm-up."
+Takeaway: Make your most important decisions in the morning. Automate or eliminate trivial choices. And never make a career decision at 4 PM on a Friday.

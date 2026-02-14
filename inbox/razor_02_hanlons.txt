@@ -1,0 +1,4 @@
+Hanlon's Razor — Robert Hanlon, 1980.
+"Never attribute to malice that which is adequately explained by stupidity." Your colleague didn't sabotage your project — they forgot. The company didn't design that policy to hurt you — nobody thought it through. Most of the frustrating things that happen to you are caused by incompetence, laziness, or miscommunication — not evil intent.
+AI connection: When AI makes a biased decision, the cause is almost always bad training data or poor design — not intentional discrimination. Hanlon's Razor applies to algorithms too: assume ignorance before malice. But fix it either way.
+Takeaway: Assuming malice makes you paranoid. Assuming incompetence makes you compassionate. Both require a response — but the second one lets you solve the problem without making an enemy.

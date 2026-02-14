@@ -1,0 +1,139 @@
+{
+  "theme": "business",
+  "design": {
+    "color_bg_primary": "#08080E",
+    "color_accent_1": "#4488FF",
+    "color_accent_2": "#FFD700",
+    "color_accent_3": "#FFFFFF",
+    "color_accent_4": "#88AACC",
+    "gradients": [
+      "linear-gradient(135deg, #0a1020 0%, #152035 100%)",
+      "linear-gradient(135deg, #080e1a 0%, #152540 50%, #101c30 100%)",
+      "linear-gradient(135deg, #0a0f18 0%, #151e2e 100%)",
+      "linear-gradient(135deg, #0c1525 0%, #1a2a48 100%)"
+    ],
+    "shape_types": [
+      "square",
+      "square",
+      "square"
+    ],
+    "shape_count_per_slide": 2,
+    "shape_opacity": 0.2,
+    "shape_border_width": 4,
+    "shape_size_range": [
+      70,
+      100
+    ],
+    "shape_animations": [
+      "rotate",
+      "float"
+    ],
+    "shape_anim_speed": [
+      5.0,
+      6.0
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromLeft",
+      "slideFromBottom"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 0.7,
+    "font_weight_title": 900,
+    "font_weight_body": 600,
+    "letter_spacing": "0.08em",
+    "text_transform": "uppercase",
+    "quote_border_width": 8,
+    "transition_speed": 0.5,
+    "progress_bar_color": "#4488FF",
+    "overall_intensity": "bold"
+  },
+  "duration_seconds": 98,
+  "slide_count": 10,
+  "presentation": {
+    "presentation_title": "The Politics of Seating Arrangements",
+    "total_duration_seconds": 98,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The Politics of Seating Arrangements",
+        "subtitle": "Where you sit in a meeting is never random. The power seat is across from the decision-maker,...",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "speaker view",
+        "body_text": "The person who talks most gets the biggest tile.",
+        "duration": 8
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "WHERE YOU SIT IN",
+        "big_text": "a meeting is never",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "The power seat is across from the decision-maker, not next to them",
+          "The person who sits at the head of the table claims authority",
+          "In a conference room, the seats closest to the door are the",
+          "The seats closest to the leader are the inner circle",
+          "AI connection: Virtual meetings flattened this dynamic — until AI-powered \"speaker view\""
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Did Anyone Tell You This?",
+        "big_text": "NO.",
+        "body_text": "Nobody tells you the real rules. Until now.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "The person who talks most gets the biggest tile.",
+        "body_text": "Screen real estate is the new seating chart.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "SCREEN REAL ESTATE IS",
+        "body_text": "Screen real estate is the new seating chart.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "The person who talks most gets the biggest tile.",
+        "body_text": "Screen real estate is the new seating chart.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "THE POWER SEAT IS",
+        "big_text": "across from the decision-maker",
+        "duration": 9
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE",
+        "follow_up_texts": [
+          "Notice where people sit. Notice where YOU sit. Physical positioning signals and reinforces status — whether you intend i",
+          "Takeaway: Notice where people sit.",
+          "Notice where YOU sit."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

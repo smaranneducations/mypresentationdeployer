@@ -1,0 +1,5 @@
+The Cynefin Framework — Dave Snowden, 2000s.
+Sort situations into: Clear, Complicated, Complex, Chaotic. Match your response to the domain (sense-analyze-respond vs probe-sense-respond).
+Top because it stops you from applying "best practice" where experimentation is required, and vice versa.
+Blind spot: Misclassifying the domain is easy; the framework doesn't do the classification for you.
+Use when choosing how to lead, decide, or intervene in messy systems. Don't force every situation into one bucket.

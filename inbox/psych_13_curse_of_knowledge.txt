@@ -1,0 +1,4 @@
+The Curse of Knowledge — Camerer, Loewenstein & Weber, 1989.
+Once you know something, you can't imagine not knowing it. Experts can't explain things simply because they've forgotten what it's like to not understand. The CEO who speaks in acronyms. The developer who says "it's obvious" to a non-technical stakeholder. The professor whose lectures are brilliant to peers and gibberish to students.
+AI connection: AI has the ultimate curse of knowledge. It was trained on the entire internet and can't calibrate to what YOU specifically don't know. It explains quantum physics and basic math with the same assumed baseline. This is why AI explanations often miss the mark.
+Takeaway: The smarter you get, the harder it becomes to communicate with those who aren't there yet. Simplify relentlessly. If a 12-year-old can't follow your explanation, it's not simple enough.

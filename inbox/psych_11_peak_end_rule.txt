@@ -1,0 +1,4 @@
+The Peak-End Rule — Daniel Kahneman.
+You don't judge an experience by its average. You judge it by its most intense moment (the peak) and how it ended. A painful medical procedure feels "not that bad" if the last 30 seconds were gentle. A great vacation is remembered by the highlight and the final day — not the boring Tuesday in between.
+AI connection: AI-designed user experiences increasingly exploit this. Make the onboarding wow moment intense (the peak) and make the last interaction delightful (the end). Everything in between can be mediocre and you'll still rate it highly.
+Takeaway: Design your presentations, pitches, and projects for peak moments and strong endings. Nobody remembers the middle. They remember how you made them feel at the top and at the close.

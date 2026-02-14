@@ -1,0 +1,148 @@
+{
+  "theme": "philosophy",
+  "design": {
+    "color_bg_primary": "#080508",
+    "color_accent_1": "#BB88FF",
+    "color_accent_2": "#FFD700",
+    "color_accent_3": "#DDDDFF",
+    "color_accent_4": "#8866CC",
+    "gradients": [
+      "linear-gradient(135deg, #0a0510 0%, #15101e 100%)",
+      "linear-gradient(135deg, #080410 0%, #14101e 50%, #0e0a18 100%)",
+      "linear-gradient(135deg, #0a060e 0%, #15101c 100%)",
+      "linear-gradient(135deg, #0c0812 0%, #1a1225 100%)"
+    ],
+    "shape_types": [
+      "circle",
+      "triangle",
+      "circle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.2,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      80,
+      130
+    ],
+    "shape_animations": [
+      "float",
+      "float",
+      "float"
+    ],
+    "shape_anim_speed": [
+      5.0,
+      6.0,
+      7.0
+    ],
+    "text_entry_animations": [
+      "slideFromTop",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 1.0,
+    "font_weight_title": 800,
+    "font_weight_body": 500,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.7,
+    "progress_bar_color": "#BB88FF",
+    "overall_intensity": "contemplative"
+  },
+  "duration_seconds": 109,
+  "slide_count": 11,
+  "presentation": {
+    "presentation_title": "The Information Paradox",
+    "total_duration_seconds": 109,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The Information Paradox",
+        "subtitle": "More information should lead to better decisions. It doesn't. After a certain point, more...",
+        "duration": 7
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "MORE INFORMATION SHOULD LEAD",
+        "big_text": "to better decisions",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "It doesn't",
+          "After a certain point, more information makes decisions worse — not because",
+          "Analysis paralysis isn't a personality flaw; it's a mathematical certainty",
+          "Humans can hold ~7 variables",
+          "Most decisions involve hundreds"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Does This Break Your Brain?",
+        "big_text": "THINK.",
+        "body_text": "The truth is the opposite of what you'd expect.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "AI connection: AI can process unlimited data — but it still needs a human to decide what MATTERS.",
+        "body_text": "Feeding an AI everything doesn't help if nobody defined the criteria.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "GARBAGE IN, CONFIDENT GARBAGE",
+        "body_text": "Garbage in, confident garbage out.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "AI connection: AI can process unlimited data — but it still needs a human to decide what MATTERS.",
+        "body_text": "Feeding an AI everything doesn't help if nobody defined the criteria.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "IT DOESN'T.",
+        "big_text": "Look again.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "After a certain point, more information makes decisions worse — not because the data is bad, but because your ability to process it collapses.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "Here Is The Point",
+        "emphasis_text": "ANALYSIS PARALYSIS ISN'T A",
+        "body_text": "Analysis paralysis isn't a personality flaw; it's a mathematical certainty.",
+        "duration": 9
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE INFORMATION PARADOX",
+        "follow_up_texts": [
+          "The goal isn't more information. It's better filtering. Know what you need to decide, identify the 3-5 inputs that matte",
+          "It's better filtering.",
+          "Know what you need to decide, identify the 3-5 inputs that matter most, and ignore the rest."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

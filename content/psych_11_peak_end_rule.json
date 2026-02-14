@@ -1,0 +1,153 @@
+{
+  "theme": "science",
+  "design": {
+    "color_bg_primary": "#060810",
+    "color_accent_1": "#00DDCC",
+    "color_accent_2": "#FFFFFF",
+    "color_accent_3": "#88BBDD",
+    "color_accent_4": "#44DD88",
+    "gradients": [
+      "linear-gradient(135deg, #060a12 0%, #0e1520 100%)",
+      "linear-gradient(135deg, #040810 0%, #0c1520 50%, #081018 100%)",
+      "linear-gradient(135deg, #06080e 0%, #0e121c 100%)",
+      "linear-gradient(135deg, #080c15 0%, #101a28 100%)"
+    ],
+    "shape_types": [
+      "triangle",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.25,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      60,
+      90
+    ],
+    "shape_animations": [
+      "rotate",
+      "rotate",
+      "float"
+    ],
+    "shape_anim_speed": [
+      4.0,
+      5.0,
+      6.0
+    ],
+    "text_entry_animations": [
+      "slideFromTop",
+      "slideFromLeft",
+      "slideFromBottom"
+    ],
+    "text_special_effects": [],
+    "text_anim_speed": 0.7,
+    "font_weight_title": 800,
+    "font_weight_body": 500,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 4,
+    "transition_speed": 0.5,
+    "progress_bar_color": "#00DDCC",
+    "overall_intensity": "precise"
+  },
+  "duration_seconds": 116,
+  "slide_count": 12,
+  "presentation": {
+    "presentation_title": "The Peak-End Rule",
+    "total_duration_seconds": 116,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The Peak-End Rule",
+        "subtitle": "Daniel Kahneman.",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "not that bad",
+        "body_text": "A great vacation is remembered by the highlight and the final day — not the boring Tuesday in between.",
+        "duration": 7
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "YOU DON'T JUDGE AN",
+        "big_text": "experience by its average",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "You judge it by its most intense moment (the peak) and how",
+          "A painful medical procedure feels \"not that bad\" if the last 30",
+          "A great vacation is remembered by the highlight and the final day",
+          "AI connection: AI-designed user experiences increasingly exploit this",
+          "Make the onboarding wow moment intense (the peak) and make the last"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Why Do You Do This?",
+        "big_text": "WHY?",
+        "body_text": "Your brain has a pattern you've never noticed.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "Everything in between can be mediocre and you'll still rate it highly.",
+        "body_text": "This changes how you see everything.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "EVERYTHING IN BETWEEN CAN",
+        "body_text": "Everything in between can be mediocre and you'll still rate it highly.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "Everything in between can be mediocre and you'll still rate it highly.",
+        "body_text": "Remember this.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "YOU JUDGE IT BY",
+        "big_text": "its most intense moment",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "A painful medical procedure feels \"not that bad\" if the last 30 seconds were gentle.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "Here Is The Point",
+        "emphasis_text": "A GREAT VACATION IS",
+        "body_text": "A great vacation is remembered by the highlight and the final day — not the boring Tuesday in between.",
+        "duration": 9
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE PEAK-END RULE",
+        "follow_up_texts": [
+          "Design your presentations, pitches, and projects for peak moments and strong endings. Nobody remembers the middle. They ",
+          "Takeaway: Design your presentations, pitches, and projects for peak moments and strong endings.",
+          "Nobody remembers the middle."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+# Output files (videos, audio, HTML — generated at runtime)
+output/
+*.mp4
+*.webm
+*.wav
+*.html
+
+# Processed files
+processed/
+inbox_archived/
+
+# Git / IDE
+.git/
+.gitignore
+.vscode/
+.cursor/
+__pycache__/
+*.pyc
+
+# Windows scheduler files (not needed in cloud)
+run_auto_post.bat
+*.vbs
+
+# Temporary/test files
+test_*.py
+generate_*.py
+regen_*.py

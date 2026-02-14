@@ -1,0 +1,155 @@
+{
+  "theme": "philosophy",
+  "design": {
+    "color_bg_primary": "#080508",
+    "color_accent_1": "#BB88FF",
+    "color_accent_2": "#FFD700",
+    "color_accent_3": "#DDDDFF",
+    "color_accent_4": "#8866CC",
+    "gradients": [
+      "linear-gradient(135deg, #0a0510 0%, #15101e 100%)",
+      "linear-gradient(135deg, #080410 0%, #14101e 50%, #0e0a18 100%)",
+      "linear-gradient(135deg, #0a060e 0%, #15101c 100%)",
+      "linear-gradient(135deg, #0c0812 0%, #1a1225 100%)"
+    ],
+    "shape_types": [
+      "circle",
+      "triangle",
+      "circle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.2,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      80,
+      130
+    ],
+    "shape_animations": [
+      "drift",
+      "float",
+      "breathe"
+    ],
+    "shape_anim_speed": [
+      5.0,
+      6.0,
+      7.0
+    ],
+    "text_entry_animations": [
+      "slideFromTop",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 1.0,
+    "font_weight_title": 800,
+    "font_weight_body": 500,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.7,
+    "progress_bar_color": "#BB88FF",
+    "overall_intensity": "contemplative"
+  },
+  "duration_seconds": 118,
+  "slide_count": 12,
+  "presentation": {
+    "presentation_title": "Bhagavad Gita 2:47",
+    "total_duration_seconds": 118,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "Bhagavad Gita 2:47",
+        "subtitle": "\"You have the right to work, but never to the fruit of work. Let not the fruit of action be your...",
+        "duration": 7
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "KRISHNA SPEAKS TO ARJUNA",
+        "big_text": "on the battlefield of",
+        "duration": 8
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "What it means: Do your best work because it's the right thing",
+          "Detach from outcomes",
+          "Focus on effort, not applause",
+          "Why it matters today: We live in a world of KPIs, quarterly",
+          "Every action is tied to a measurable result"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Why Does This Still Matter?",
+        "big_text": "TIMELESS.",
+        "body_text": "Written thousands of years ago. Still true today.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "But the people who do their best work — the ones who build things that last — aren't driven by the scorecard.",
+        "body_text": "They're driven by the craft.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "THAT'S A UNIQUELY HUMAN",
+        "body_text": "That's a uniquely human capability.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "But the people who do their best work — the ones who build things that last — aren't driven by the scorecard.",
+        "body_text": "They're driven by the craft.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "WHAT IT MEANS: DO",
+        "big_text": "your best work because",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "Detach from outcomes.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "Here Is The Point",
+        "emphasis_text": "FOCUS ON EFFORT, NOT",
+        "body_text": "Focus on effort, not applause.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Principle",
+        "quote_text": "Why it matters today: We live in a world of KPIs, quarterly targets, and performance bonuses.",
+        "body_text": "Think about it.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "BHAGAVAD GITA 2:47",
+        "follow_up_texts": [
+          "Control your effort. Release the outcome. That's not passivity — it's the highest form of discipline.",
+          "Takeaway: Control your effort.",
+          "Release the outcome."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

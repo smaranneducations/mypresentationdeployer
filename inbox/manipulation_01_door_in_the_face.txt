@@ -1,0 +1,4 @@
+The Door-in-the-Face Technique — Robert Cialdini, 1975.
+Ask for something outrageous first. Get rejected. Then ask for what you actually want — it feels reasonable by comparison. Your boss asks you to work the entire weekend. You say no. Then they ask for just Saturday morning. Suddenly that feels fair. It wasn't. You were never going to work the full weekend — they never expected you to.
+AI connection: Recommendation algorithms use a version of this. Show you an expensive option first, then the "deal" they actually want you to buy. The contrast does the selling.
+Takeaway: When someone makes an absurd request then "compromises," ask yourself: was the second ask their real goal all along?

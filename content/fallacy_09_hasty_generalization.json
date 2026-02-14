@@ -1,0 +1,141 @@
+{
+  "theme": "philosophy",
+  "design": {
+    "color_bg_primary": "#080508",
+    "color_accent_1": "#BB88FF",
+    "color_accent_2": "#FFD700",
+    "color_accent_3": "#DDDDFF",
+    "color_accent_4": "#8866CC",
+    "gradients": [
+      "linear-gradient(135deg, #0a0510 0%, #15101e 100%)",
+      "linear-gradient(135deg, #080410 0%, #14101e 50%, #0e0a18 100%)",
+      "linear-gradient(135deg, #0a060e 0%, #15101c 100%)",
+      "linear-gradient(135deg, #0c0812 0%, #1a1225 100%)"
+    ],
+    "shape_types": [
+      "circle",
+      "triangle",
+      "circle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.2,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      80,
+      130
+    ],
+    "shape_animations": [
+      "float",
+      "float",
+      "float"
+    ],
+    "shape_anim_speed": [
+      5.0,
+      6.0,
+      7.0
+    ],
+    "text_entry_animations": [
+      "slideFromTop",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 1.0,
+    "font_weight_title": 800,
+    "font_weight_body": 500,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.7,
+    "progress_bar_color": "#BB88FF",
+    "overall_intensity": "contemplative"
+  },
+  "duration_seconds": 97,
+  "slide_count": 10,
+  "presentation": {
+    "presentation_title": "HASTY GENERALIZATION",
+    "total_duration_seconds": 97,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "HASTY GENERALIZATION",
+        "subtitle": "Drawing broad conclusions from limited examples.",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "we're never hiring from there again.",
+        "body_text": "Anecdotes feel real.",
+        "duration": 7
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "ONE BAD HIRE FROM",
+        "big_text": "a certain school, and",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "Anecdotes feel real",
+          "Data feels abstract",
+          "So we generalize from the one story we know",
+          "It shapes hiring, buying, and who we trust",
+          "It's the engine of stereotypes"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Do You Fall For This?",
+        "big_text": "THINK.",
+        "body_text": "This logical trap is everywhere — and you don't see it.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "Spot it: When a sweeping claim is backed by one or two examples.",
+        "body_text": "Ask: How many cases would we need to see before this conclusion is fair?",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "YOUR SAMPLE SIZE IS",
+        "body_text": "Your sample size is probably too small.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "Spot it: When a sweeping claim is backed by one or two examples.",
+        "body_text": "Ask: How many cases would we need to see before this conclusion is fair?",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "ANECDOTES FEEL REAL.",
+        "big_text": "Look again.",
+        "duration": 9
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "HASTY GENERALIZATION",
+        "follow_up_texts": [
+          "We do this constantly.",
+          "Takeaway: We do this constantly.",
+          "Your sample size is probably too small."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

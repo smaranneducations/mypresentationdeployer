@@ -1,0 +1,148 @@
+{
+  "theme": "philosophy",
+  "design": {
+    "color_bg_primary": "#080508",
+    "color_accent_1": "#BB88FF",
+    "color_accent_2": "#FFD700",
+    "color_accent_3": "#DDDDFF",
+    "color_accent_4": "#8866CC",
+    "gradients": [
+      "linear-gradient(135deg, #0a0510 0%, #15101e 100%)",
+      "linear-gradient(135deg, #080410 0%, #14101e 50%, #0e0a18 100%)",
+      "linear-gradient(135deg, #0a060e 0%, #15101c 100%)",
+      "linear-gradient(135deg, #0c0812 0%, #1a1225 100%)"
+    ],
+    "shape_types": [
+      "circle",
+      "triangle",
+      "circle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.2,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      80,
+      130
+    ],
+    "shape_animations": [
+      "drift",
+      "float",
+      "breathe"
+    ],
+    "shape_anim_speed": [
+      5.0,
+      6.0,
+      7.0
+    ],
+    "text_entry_animations": [
+      "slideFromTop",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 1.0,
+    "font_weight_title": 800,
+    "font_weight_body": 500,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.7,
+    "progress_bar_color": "#BB88FF",
+    "overall_intensity": "contemplative"
+  },
+  "duration_seconds": 111,
+  "slide_count": 11,
+  "presentation": {
+    "presentation_title": "Pirkei Avot 1:14 (Torah/Talmud)",
+    "total_duration_seconds": 111,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "Pirkei Avot 1:14 (Torah/Talmud)",
+        "subtitle": "Hillel says: \"If I am not for myself, who will be for me? If I am only for myself, what am I?...",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "If I am not for myself, who will be for me? If I am only for myself, what am I? And if not now, when?",
+        "body_text": "From the Pirkei Avot (Ethics of the Fathers), a tractate of the Mishnah in the Jewish Talmudic tradition.",
+        "duration": 11
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "FROM THE PIRKEI AVOT (ETHICS",
+        "big_text": "a tractate of the Mishnah",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "Rabbi Hillel, one of the most important figures in Jewish history, 1st",
+          "What it means: Three questions that cover all of human ethics",
+          "First: advocate for yourself — nobody else will",
+          "Second: but don't be selfish — a life lived only for yourself",
+          "Third: don't wait — the right time is now"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Why Does This Still Matter?",
+        "big_text": "TIMELESS.",
+        "body_text": "Written thousands of years ago. Still true today.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "Three sentences.",
+        "body_text": "Complete moral philosophy.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "THE AWARENESS THAT YOUR",
+        "body_text": "The awareness that your time is limited is the most powerful motivator humans have.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "Three sentences.",
+        "body_text": "Complete moral philosophy.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "RABBI HILLEL",
+        "big_text": "one of the most important",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "What it means: Three questions that cover all of human ethics.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "PIRKEI AVOT 1:14",
+        "follow_up_texts": [
+          "Advocate for yourself. Serve others. Start now. Three rules. Complete life philosophy.",
+          "Serve others.",
+          "Three rules."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

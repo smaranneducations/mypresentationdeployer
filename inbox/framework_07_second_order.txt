@@ -1,0 +1,5 @@
+Second-Order Thinking — Howard Marks (Oaktree), widely cited in investing.
+Ask: "And then what?" Consider the consequences of the consequences, not just the first step.
+Excels at avoiding unintended outcomes and spotting knock-on effects in complex systems.
+Weakness: Can lead to analysis paralysis; chains of "and then what?" can go infinite or wrong.
+Use when one decision triggers many downstream effects. Not for every small choice—speed has value too.

@@ -1,0 +1,133 @@
+{
+  "theme": "education",
+  "design": {
+    "color_bg_primary": "#0a0a10",
+    "color_accent_1": "#5588FF",
+    "color_accent_2": "#FF8844",
+    "color_accent_3": "#FFFFFF",
+    "color_accent_4": "#44CC88",
+    "gradients": [
+      "linear-gradient(135deg, #0a0e18 0%, #15202e 100%)",
+      "linear-gradient(135deg, #080a14 0%, #121c2a 50%, #0e1822 100%)",
+      "linear-gradient(135deg, #0a0c16 0%, #151e28 100%)",
+      "linear-gradient(135deg, #0c1020 0%, #1a2538 100%)"
+    ],
+    "shape_types": [
+      "circle",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.3,
+    "shape_border_width": 4,
+    "shape_size_range": [
+      70,
+      110
+    ],
+    "shape_animations": [
+      "float",
+      "bounce",
+      "rotate"
+    ],
+    "shape_anim_speed": [
+      3.5,
+      2.5,
+      4.0
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromBottom",
+      "slideFromRight",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 0.7,
+    "font_weight_title": 800,
+    "font_weight_body": 600,
+    "letter_spacing": "0.05em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.5,
+    "progress_bar_color": "#5588FF",
+    "overall_intensity": "engaging"
+  },
+  "duration_seconds": 90,
+  "slide_count": 9,
+  "presentation": {
+    "presentation_title": "Design Thinking",
+    "total_duration_seconds": 90,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "Design Thinking",
+        "subtitle": "IDEO / Tim Brown; roots in human-centered design (1960s onward).",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "we built it, nobody came.",
+        "body_text": "Use for product and service innovation with real users.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "EMPATHIZE, DEFINE, IDEATE, PROTOTYPE",
+        "big_text": "test—human needs first, then",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "Excels at innovation where user behavior and desirability are unknowns; reduces \"we",
+          "Blind spot: Can be slow and workshop-heavy; not every problem needs full",
+          "Use for product and service innovation with real users",
+          "Skip for well-defined technical or process problems"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Do You Use This Framework?",
+        "big_text": "HOW?",
+        "body_text": "The best thinkers use structured approaches.",
+        "duration": 9
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "EXCELS AT INNOVATION WHERE",
+        "big_text": "user behavior and desirability",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "Blind spot: Can be slow and workshop-heavy; not every problem needs full empathy sprints.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "Here Is The Point",
+        "emphasis_text": "USE FOR PRODUCT AND",
+        "body_text": "Use for product and service innovation with real users.",
+        "duration": 9
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "DESIGN THINKING",
+        "follow_up_texts": [
+          "Use for product and service innovation with real users.",
+          "Skip for well-defined technical or process problems."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

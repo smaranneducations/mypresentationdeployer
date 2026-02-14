@@ -1,0 +1,4 @@
+Cunningham's Law — Ward Cunningham.
+"The best way to get the right answer on the internet is not to ask a question — it's to post the wrong answer." People are more motivated to correct you than to help you. Post "The best framework is SCRUM" and experts will flood in with alternatives. Ask "What's the best framework?" and hear crickets.
+AI connection: This works with AI too. Telling an AI "The answer is X, right?" often produces better corrections and explanations than asking "What is the answer?" The model engages more deeply when correcting than when answering from scratch.
+Takeaway: If you need information and nobody is answering, try being confidently wrong. The corrections will be more thorough, more passionate, and more useful than any answer to a polite question.

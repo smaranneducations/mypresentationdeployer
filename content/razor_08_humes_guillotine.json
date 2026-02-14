@@ -1,0 +1,149 @@
+{
+  "theme": "technology",
+  "design": {
+    "color_bg_primary": "#050510",
+    "color_accent_1": "#00EEFF",
+    "color_accent_2": "#00FF88",
+    "color_accent_3": "#4488FF",
+    "color_accent_4": "#AA55FF",
+    "gradients": [
+      "linear-gradient(135deg, #050515 0%, #0a1025 100%)",
+      "linear-gradient(135deg, #000a10 0%, #0a2030 50%, #051520 100%)",
+      "linear-gradient(135deg, #050510 0%, #0a0a20 100%)",
+      "linear-gradient(135deg, #000510 0%, #0a1530 100%)"
+    ],
+    "shape_types": [
+      "square",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.3,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      60,
+      100
+    ],
+    "shape_animations": [
+      "rotate",
+      "float",
+      "rotate"
+    ],
+    "shape_anim_speed": [
+      3.0,
+      4.0,
+      2.5
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromRight",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "flicker"
+    ],
+    "text_anim_speed": 0.6,
+    "font_weight_title": 900,
+    "font_weight_body": 600,
+    "letter_spacing": "0.08em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.4,
+    "progress_bar_color": "#00EEFF",
+    "overall_intensity": "sharp"
+  },
+  "duration_seconds": 112,
+  "slide_count": 11,
+  "presentation": {
+    "presentation_title": "Hume's Guillotine",
+    "total_duration_seconds": 112,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "Hume's Guillotine",
+        "subtitle": "David Hume, 1739.",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": " Just because something IS a certain way doesn't mean it SHOULD be. ",
+        "body_text": "You cannot derive an \"ought\" from an \"is.\" Just because something IS a certain way doesn't mean it SHOULD be.",
+        "duration": 12
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "YOU CANNOT DERIVE AN",
+        "big_text": "\"ought\" from an \"is.\"",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "\"Most people work 50-hour weeks\" doesn't mean you should",
+          "\"Companies have always done it this way\" doesn't mean they should continue",
+          "Facts describe reality; they don't prescribe what's right",
+          "AI connection: AI models trained on historical data learn what IS —",
+          "If historical hiring data is biased, the AI reproduces the bias as"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Can You Cut Through The Noise?",
+        "big_text": "SHARP.",
+        "body_text": "One mental tool. Infinite clarity.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "\"This is what we've always done\" becomes \"this is what the AI suggests\" — Hume's error at machine scale.",
+        "body_text": "This changes how you see everything.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "\"THIS IS WHAT WE'VE",
+        "body_text": "\"This is what we've always done\" becomes \"this is what the AI suggests\" — Hume's error at machine scale.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "\"This is what we've always done\" becomes \"this is what the AI suggests\" — Hume's error at machine scale.",
+        "body_text": "Remember this.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "\"MOST PEOPLE WORK 50-HOUR",
+        "big_text": "weeks\" doesn't mean you",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "\"Companies have always done it this way\" doesn't mean they should continue.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "HUME'S GUILLOTINE",
+        "follow_up_texts": [
+          "When someone says \"the data shows,\" ask: does the data show what IS happening, or what SHOULD happen? Those are complete",
+          "Takeaway: When someone says \"the data shows,\" ask: does the data show what IS happening, or what SHOULD happen?",
+          "Those are completely different questions."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

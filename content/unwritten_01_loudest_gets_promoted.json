@@ -1,0 +1,146 @@
+{
+  "theme": "business",
+  "design": {
+    "color_bg_primary": "#08080E",
+    "color_accent_1": "#4488FF",
+    "color_accent_2": "#FFD700",
+    "color_accent_3": "#FFFFFF",
+    "color_accent_4": "#88AACC",
+    "gradients": [
+      "linear-gradient(135deg, #0a1020 0%, #152035 100%)",
+      "linear-gradient(135deg, #080e1a 0%, #152540 50%, #101c30 100%)",
+      "linear-gradient(135deg, #0a0f18 0%, #151e2e 100%)",
+      "linear-gradient(135deg, #0c1525 0%, #1a2a48 100%)"
+    ],
+    "shape_types": [
+      "square",
+      "square",
+      "square"
+    ],
+    "shape_count_per_slide": 2,
+    "shape_opacity": 0.2,
+    "shape_border_width": 4,
+    "shape_size_range": [
+      70,
+      100
+    ],
+    "shape_animations": [
+      "rotate",
+      "float"
+    ],
+    "shape_anim_speed": [
+      5.0,
+      6.0
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromLeft",
+      "slideFromBottom"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 0.7,
+    "font_weight_title": 900,
+    "font_weight_body": 600,
+    "letter_spacing": "0.08em",
+    "text_transform": "uppercase",
+    "quote_border_width": 8,
+    "transition_speed": 0.5,
+    "progress_bar_color": "#4488FF",
+    "overall_intensity": "bold"
+  },
+  "duration_seconds": 111,
+  "slide_count": 11,
+  "presentation": {
+    "presentation_title": "Why the Loudest Person in the Meeting Gets Promoted",
+    "total_duration_seconds": 111,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "Why the Loudest Person in the",
+        "subtitle": "Visibility beats competence in most organizations. The person who speaks up — even with average...",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "showed leadership",
+        "body_text": "Speaking up IS the performance.",
+        "duration": 11
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "VISIBILITY BEATS COMPETENCE IN MOST ORGA",
+        "big_text": "Look again.",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "The person who speaks up — even with average ideas — gets",
+          "The quiet expert gets overlooked",
+          "Promotion committees don't review your code or your spreadsheets; they remember who",
+          "Speaking up IS the performance",
+          "AI connection: AI tools that summarize meetings capture who spoke and what"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Did Anyone Tell You This?",
+        "big_text": "NO.",
+        "body_text": "Nobody tells you the real rules. Until now.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "If you stay quiet, you literally don't exist in the AI-generated record.",
+        "body_text": "This changes how you see everything.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "IF YOU STAY QUIET,",
+        "body_text": "If you stay quiet, you literally don't exist in the AI-generated record.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "If you stay quiet, you literally don't exist in the AI-generated record.",
+        "body_text": "Remember this.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "THE PERSON WHO SPEAKS",
+        "big_text": "up — even with",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "The quiet expert gets overlooked.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "WHY",
+        "follow_up_texts": [
+          "Being good at your job and being seen as good at your job are two different skills. Master both, or get passed over by s",
+          "If you stay quiet, you literally don't exist in the AI-generated record.",
+          "Takeaway: Being good at your job and being seen as good at your job are two different skills."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

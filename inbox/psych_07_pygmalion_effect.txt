@@ -1,0 +1,4 @@
+The Pygmalion Effect — Rosenthal & Jacobson, 1968.
+When teachers were told (falsely) that certain students were "gifted," those students actually performed better. Not because they were smarter — but because the teachers treated them differently. Higher expectations created higher performance. Expectations shape reality.
+AI connection: AI grading and assessment tools can create reverse Pygmalion effects. If an algorithm labels a student "low potential" based on early data, teachers may unconsciously lower expectations — creating the very outcome the AI predicted. The prediction becomes self-fulfilling.
+Takeaway: What you expect from people, they tend to deliver. Expect more — genuinely — and watch performance follow. But be careful with labels: they create the reality they describe.

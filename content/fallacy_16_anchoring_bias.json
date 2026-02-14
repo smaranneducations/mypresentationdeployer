@@ -1,0 +1,141 @@
+{
+  "theme": "philosophy",
+  "design": {
+    "color_bg_primary": "#080508",
+    "color_accent_1": "#BB88FF",
+    "color_accent_2": "#FFD700",
+    "color_accent_3": "#DDDDFF",
+    "color_accent_4": "#8866CC",
+    "gradients": [
+      "linear-gradient(135deg, #0a0510 0%, #15101e 100%)",
+      "linear-gradient(135deg, #080410 0%, #14101e 50%, #0e0a18 100%)",
+      "linear-gradient(135deg, #0a060e 0%, #15101c 100%)",
+      "linear-gradient(135deg, #0c0812 0%, #1a1225 100%)"
+    ],
+    "shape_types": [
+      "circle",
+      "triangle",
+      "circle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.2,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      80,
+      130
+    ],
+    "shape_animations": [
+      "float",
+      "float",
+      "float"
+    ],
+    "shape_anim_speed": [
+      5.0,
+      6.0,
+      7.0
+    ],
+    "text_entry_animations": [
+      "slideFromTop",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 1.0,
+    "font_weight_title": 800,
+    "font_weight_body": 500,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.7,
+    "progress_bar_color": "#BB88FF",
+    "overall_intensity": "contemplative"
+  },
+  "duration_seconds": 103,
+  "slide_count": 10,
+  "presentation": {
+    "presentation_title": "ANCHORING BIAS",
+    "total_duration_seconds": 103,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "ANCHORING BIAS",
+        "subtitle": "Over-relying on the first piece of information you hear.",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "If we didn't know that number, what would we think is fair or true?",
+        "body_text": "Takeaway: We do this constantly.",
+        "duration": 13
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "THE FIRST NUMBER IN",
+        "big_text": "a salary negotiation",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "The first price you see on a listing",
+          "The first diagnosis a doctor considers",
+          "That anchor drags everything that follows toward it",
+          "We adjust from the starting point instead of thinking from zero",
+          "Salespeople know it"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Do You Fall For This?",
+        "big_text": "THINK.",
+        "body_text": "This logical trap is everywhere — and you don't see it.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "So do we, when we're not careful.",
+        "body_text": "We end up with deals, decisions, and beliefs that were set by a number or idea that might be arbitrary.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "THE FIRST NUMBER IN",
+        "body_text": "The first number in the room often wins.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "So do we, when we're not careful.",
+        "body_text": "We end up with deals, decisions, and beliefs that were set by a number or idea that might be arbitrary.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "THE FIRST PRICE YOU",
+        "big_text": "see on a listing.",
+        "duration": 9
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "ANCHORING BIAS",
+        "follow_up_texts": [
+          "We do this constantly.",
+          "Takeaway: We do this constantly.",
+          "The first number in the room often wins."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

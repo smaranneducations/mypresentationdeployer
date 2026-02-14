@@ -1,0 +1,133 @@
+{
+  "theme": "career",
+  "design": {
+    "color_bg_primary": "#0a080c",
+    "color_accent_1": "#5599FF",
+    "color_accent_2": "#FF8844",
+    "color_accent_3": "#DDDDDD",
+    "color_accent_4": "#44BBAA",
+    "gradients": [
+      "linear-gradient(135deg, #0a0e18 0%, #151e30 100%)",
+      "linear-gradient(135deg, #080a14 0%, #122030 50%, #0e1825 100%)",
+      "linear-gradient(135deg, #0a0c16 0%, #151c2e 100%)",
+      "linear-gradient(135deg, #0c1020 0%, #1a2540 100%)"
+    ],
+    "shape_types": [
+      "square",
+      "triangle",
+      "square"
+    ],
+    "shape_count_per_slide": 2,
+    "shape_opacity": 0.25,
+    "shape_border_width": 4,
+    "shape_size_range": [
+      60,
+      100
+    ],
+    "shape_animations": [
+      "rotate",
+      "bounce"
+    ],
+    "shape_anim_speed": [
+      4.0,
+      3.0
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromRight",
+      "slideFromLeft",
+      "slideFromBottom"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 0.6,
+    "font_weight_title": 900,
+    "font_weight_body": 600,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.4,
+    "progress_bar_color": "#5599FF",
+    "overall_intensity": "energetic"
+  },
+  "duration_seconds": 92,
+  "slide_count": 9,
+  "presentation": {
+    "presentation_title": "We're going through a restructuring",
+    "total_duration_seconds": 92,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "We're going through a restructuring",
+        "subtitle": "What people think: \"We're reorganizing to work better.\"\nWhat it really means: \"Heads are rolling.",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "We're going through a restructuring",
+        "body_text": "Budgets are cut.",
+        "duration": 11
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "WHAT PEOPLE THINK: \"WE'RE",
+        "big_text": "reorganizing to work better.\"",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "Budgets are cut",
+          "Your role, your team, or your security may change. 'Restructuring' is the",
+          "There are winners and losers",
+          "If you're not in the room where decisions are made, assume your",
+          "Takeaway: When you hear \"restructuring,\" update your résumé and your network"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "What Does It Really Mean?",
+        "big_text": "DECODE.",
+        "body_text": "The words people use reveal what they really mean.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "Hope for the best; prepare for the worst.",
+        "body_text": "This changes how you see everything.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "HOPE FOR THE BEST;",
+        "body_text": "Hope for the best; prepare for the worst.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "Hope for the best; prepare for the worst.",
+        "body_text": "Remember this.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "WE'RE",
+        "follow_up_texts": [
+          "When you hear \"restructuring,\" update your résumé and your network.",
+          "Takeaway: When you hear \"restructuring,\" update your résumé and your network.",
+          "Hope for the best; prepare for the worst."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

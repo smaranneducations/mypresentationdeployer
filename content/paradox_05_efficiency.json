@@ -1,0 +1,155 @@
+{
+  "theme": "philosophy",
+  "design": {
+    "color_bg_primary": "#080508",
+    "color_accent_1": "#BB88FF",
+    "color_accent_2": "#FFD700",
+    "color_accent_3": "#DDDDFF",
+    "color_accent_4": "#8866CC",
+    "gradients": [
+      "linear-gradient(135deg, #0a0510 0%, #15101e 100%)",
+      "linear-gradient(135deg, #080410 0%, #14101e 50%, #0e0a18 100%)",
+      "linear-gradient(135deg, #0a060e 0%, #15101c 100%)",
+      "linear-gradient(135deg, #0c0812 0%, #1a1225 100%)"
+    ],
+    "shape_types": [
+      "circle",
+      "triangle",
+      "circle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.2,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      80,
+      130
+    ],
+    "shape_animations": [
+      "float",
+      "float",
+      "float"
+    ],
+    "shape_anim_speed": [
+      5.0,
+      6.0,
+      7.0
+    ],
+    "text_entry_animations": [
+      "slideFromTop",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 1.0,
+    "font_weight_title": 800,
+    "font_weight_body": 500,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.7,
+    "progress_bar_color": "#BB88FF",
+    "overall_intensity": "contemplative"
+  },
+  "duration_seconds": 120,
+  "slide_count": 12,
+  "presentation": {
+    "presentation_title": "The Efficiency Paradox",
+    "total_duration_seconds": 120,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The Efficiency Paradox",
+        "subtitle": "The more efficient you become, the more work you generate. Email was supposed to save time; it...",
+        "duration": 7
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "THE MORE EFFICIENT YOU",
+        "big_text": "become, the more work",
+        "duration": 10
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "Email was supposed to save time; it created 100x more communication",
+          "Faster highways attract more drivers and create more traffic",
+          "AI automates a report that took 3 days?",
+          "Now leadership wants it daily",
+          "Efficiency doesn't reduce work — it raises expectations"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Does This Break Your Brain?",
+        "big_text": "THINK.",
+        "body_text": "The truth is the opposite of what you'd expect.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "AI connection: This is AI's defining paradox right now.",
+        "body_text": "Every AI tool that saves time creates new demands to fill that time.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "THE 4-HOUR TASK BECOMES",
+        "body_text": "The 4-hour task becomes a 10-minute task — and now you do 24 of them instead of one.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "AI connection: This is AI's defining paradox right now.",
+        "body_text": "Every AI tool that saves time creates new demands to fill that time.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "EMAIL WAS SUPPOSED TO",
+        "big_text": "save time; it created",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "Faster highways attract more drivers and create more traffic.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "Here Is The Point",
+        "emphasis_text": "AI AUTOMATES A REPORT",
+        "body_text": "AI automates a report that took 3 days?",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Principle",
+        "quote_text": "Now leadership wants it daily.",
+        "body_text": "Think about it.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE EFFICIENCY PARADOX",
+        "follow_up_texts": [
+          "Efficiency without boundaries is a treadmill. When you save time, protect that time — or someone will fill it instantly.",
+          "The 4-hour task becomes a 10-minute task — and now you do 24 of them instead of one.",
+          "Takeaway: Efficiency without boundaries is a treadmill."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

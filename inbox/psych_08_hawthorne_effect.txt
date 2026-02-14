@@ -1,0 +1,4 @@
+The Hawthorne Effect — 1920s-1930s, Western Electric.
+People change their behavior when they know they're being observed. Factory workers produced more — not because of better lighting or breaks — but because researchers were watching them. The attention itself caused the change. Observation alters the outcome.
+AI connection: AI workplace surveillance creates a permanent Hawthorne Effect. When you know your screen time, keystrokes, and emails are being monitored, you behave differently. But the Hawthorne Effect wears off — initial productivity gains from monitoring decline as people normalize or game the metrics.
+Takeaway: Watching people changes what they do — but not necessarily for the better. Short-term compliance isn't long-term excellence. If you need to monitor people to get results, the problem isn't productivity — it's trust.

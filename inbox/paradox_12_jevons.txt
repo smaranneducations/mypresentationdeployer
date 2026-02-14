@@ -1,0 +1,4 @@
+Jevons Paradox — William Stanley Jevons, 1865.
+When you make something more efficient, people use MORE of it, not less. More fuel-efficient cars? People drive more. Cheaper data storage? Companies collect everything. Faster internet? We stream 4K instead of 480p. Efficiency gains are consumed by increased demand.
+AI connection: AI makes content creation 10x more efficient. Result? 10x more content, not 10x less effort. AI makes code generation faster. Result? More features shipped, not shorter workdays. Jevons predicted this 160 years ago.
+Takeaway: Efficiency doesn't free you — it raises the baseline. The only way to capture efficiency gains is to intentionally NOT scale up. And almost nobody does that.

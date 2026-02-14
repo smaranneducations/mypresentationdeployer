@@ -1,0 +1,4 @@
+Hume's Guillotine — David Hume, 1739.
+You cannot derive an "ought" from an "is." Just because something IS a certain way doesn't mean it SHOULD be. "Most people work 50-hour weeks" doesn't mean you should. "Companies have always done it this way" doesn't mean they should continue. Facts describe reality; they don't prescribe what's right.
+AI connection: AI models trained on historical data learn what IS — not what OUGHT to be. If historical hiring data is biased, the AI reproduces the bias as a recommendation. "This is what we've always done" becomes "this is what the AI suggests" — Hume's error at machine scale.
+Takeaway: When someone says "the data shows," ask: does the data show what IS happening, or what SHOULD happen? Those are completely different questions. Don't let descriptive statistics make prescriptive decisions.

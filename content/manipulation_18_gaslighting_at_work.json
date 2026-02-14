@@ -1,0 +1,139 @@
+{
+  "theme": "politics",
+  "design": {
+    "color_bg_primary": "#0a0505",
+    "color_accent_1": "#FF2244",
+    "color_accent_2": "#FFFFFF",
+    "color_accent_3": "#223388",
+    "color_accent_4": "#DDCC00",
+    "gradients": [
+      "linear-gradient(135deg, #120508 0%, #1e0a10 100%)",
+      "linear-gradient(135deg, #0a0005 0%, #1a0510 50%, #12040a 100%)",
+      "linear-gradient(135deg, #0e0408 0%, #1a0a12 100%)",
+      "linear-gradient(135deg, #100610 0%, #200c18 100%)"
+    ],
+    "shape_types": [
+      "triangle",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.35,
+    "shape_border_width": 6,
+    "shape_size_range": [
+      70,
+      110
+    ],
+    "shape_animations": [
+      "rotate",
+      "bounce",
+      "rotate"
+    ],
+    "shape_anim_speed": [
+      2.0,
+      1.5,
+      2.5
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromRight",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "flicker"
+    ],
+    "text_anim_speed": 0.5,
+    "font_weight_title": 900,
+    "font_weight_body": 700,
+    "letter_spacing": "0.12em",
+    "text_transform": "uppercase",
+    "quote_border_width": 10,
+    "transition_speed": 0.3,
+    "progress_bar_color": "#FF2244",
+    "overall_intensity": "intense"
+  },
+  "duration_seconds": 99,
+  "slide_count": 10,
+  "presentation": {
+    "presentation_title": "Gaslighting at Work",
+    "total_duration_seconds": 99,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "Gaslighting at Work",
+        "subtitle": "making someone doubt their own perception.",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "That's not what happened in the meeting.",
+        "body_text": "Over time, you stop trusting yourself and start deferring to the gaslighter.",
+        "duration": 9
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "\"THAT'S NOT WHAT HAPPENED",
+        "big_text": "in the meeting.\" \"I",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "Over time, you stop trusting yourself and start deferring to the gaslighter",
+          "AI connection: As AI-generated meeting transcripts and summaries become the \"official record,\"",
+          "If the AI summary doesn't match your memory, which do you trust?"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Are You Being Played?",
+        "big_text": "WATCH.",
+        "body_text": "This tactic is used on you more than you realize.",
+        "duration": 9
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "OVER TIME, YOU STOP",
+        "big_text": "trusting yourself and start",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "AI connection: As AI-generated meeting transcripts and summaries become the \"official record,\" whoever controls the AI summary controls the narrative.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "Here Is The Point",
+        "emphasis_text": "IF THE AI SUMMARY",
+        "body_text": "If the AI summary doesn't match your memory, which do you trust?",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Principle",
+        "quote_text": "\"That's not what happened in the meeting.\" \"I never said that.\" \"You're remembering it wrong.\" \"I think you're being too sensitive.\" Professional gasl",
+        "body_text": "Think about it.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "GASLIGHTING AT WORK",
+        "follow_up_texts": [
+          "Document everything in real time. If someone repeatedly makes you doubt clear memories, the problem isn't your memory — ",
+          "If the AI summary doesn't match your memory, which do you trust?",
+          "Takeaway: Document everything in real time."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "theme": "philosophy",
+  "design": {
+    "color_bg_primary": "#080508",
+    "color_accent_1": "#BB88FF",
+    "color_accent_2": "#FFD700",
+    "color_accent_3": "#DDDDFF",
+    "color_accent_4": "#8866CC",
+    "gradients": [
+      "linear-gradient(135deg, #0a0510 0%, #15101e 100%)",
+      "linear-gradient(135deg, #080410 0%, #14101e 50%, #0e0a18 100%)",
+      "linear-gradient(135deg, #0a060e 0%, #15101c 100%)",
+      "linear-gradient(135deg, #0c0812 0%, #1a1225 100%)"
+    ],
+    "shape_types": [
+      "circle",
+      "triangle",
+      "circle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.2,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      80,
+      130
+    ],
+    "shape_animations": [
+      "float",
+      "float",
+      "float"
+    ],
+    "shape_anim_speed": [
+      5.0,
+      6.0,
+      7.0
+    ],
+    "text_entry_animations": [
+      "slideFromTop",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 1.0,
+    "font_weight_title": 800,
+    "font_weight_body": 500,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.7,
+    "progress_bar_color": "#BB88FF",
+    "overall_intensity": "contemplative"
+  },
+  "duration_seconds": 96,
+  "slide_count": 10,
+  "presentation": {
+    "presentation_title": "SLIPPERY SLOPE",
+    "total_duration_seconds": 96,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "SLIPPERY SLOPE",
+        "subtitle": "\"If A happens, then Z will inevitably follow.\"",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "If A happens, then Z will inevitably follow.",
+        "body_text": "Fear does the work.",
+        "duration": 7
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "\"IF WE ALLOW ONE",
+        "big_text": "remote day, soon nobody",
+        "duration": 8
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "Fear does the work",
+          "Evidence often doesn't",
+          "We block good changes because we're scared of imaginary futures",
+          "Spot it: When someone says one change will \"inevitably\" or \"certainly\" lead",
+          "Ask: What's the actual mechanism?"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Do You Fall For This?",
+        "big_text": "THINK.",
+        "body_text": "This logical trap is everywhere — and you don't see it.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "What would have to be true at each step?",
+        "body_text": "Usually the chain breaks.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "MOST AREN'T.",
+        "body_text": "Most aren't.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "What would have to be true at each step?",
+        "body_text": "Usually the chain breaks.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "FEAR DOES THE WORK.",
+        "big_text": "Look again.",
+        "duration": 9
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "SLIPPERY SLOPE",
+        "follow_up_texts": [
+          "We do this when we're resistant to change.",
+          "Not every slope is slippery.",
+          "Most aren't."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

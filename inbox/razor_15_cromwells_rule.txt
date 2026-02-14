@@ -1,0 +1,4 @@
+Cromwell's Rule — Dennis Lindley (named after Oliver Cromwell).
+"Never assign 100% or 0% probability to anything." No matter how certain you are, leave room for being wrong. History is full of "impossible" events that happened. "There's no way they'll go bankrupt." "This technology will never take off." "They would never do that."
+AI connection: AI confidence scores should never be 100%. But many AI systems present outputs with no uncertainty indicator at all — implying absolute confidence. An AI that says "this is definitely X" without a confidence interval is violating Cromwell's Rule.
+Takeaway: Reserve a sliver of doubt for everything you believe. Not as weakness — as wisdom. The person who says "I'm 100% certain" is telling you more about their blind spots than their knowledge.

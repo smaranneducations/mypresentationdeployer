@@ -1,0 +1,141 @@
+{
+  "theme": "philosophy",
+  "design": {
+    "color_bg_primary": "#080508",
+    "color_accent_1": "#BB88FF",
+    "color_accent_2": "#FFD700",
+    "color_accent_3": "#DDDDFF",
+    "color_accent_4": "#8866CC",
+    "gradients": [
+      "linear-gradient(135deg, #0a0510 0%, #15101e 100%)",
+      "linear-gradient(135deg, #080410 0%, #14101e 50%, #0e0a18 100%)",
+      "linear-gradient(135deg, #0a060e 0%, #15101c 100%)",
+      "linear-gradient(135deg, #0c0812 0%, #1a1225 100%)"
+    ],
+    "shape_types": [
+      "circle",
+      "triangle",
+      "circle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.2,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      80,
+      130
+    ],
+    "shape_animations": [
+      "float",
+      "float",
+      "float"
+    ],
+    "shape_anim_speed": [
+      5.0,
+      6.0,
+      7.0
+    ],
+    "text_entry_animations": [
+      "slideFromTop",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "pulse"
+    ],
+    "text_anim_speed": 1.0,
+    "font_weight_title": 800,
+    "font_weight_body": 500,
+    "letter_spacing": "0.06em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.7,
+    "progress_bar_color": "#BB88FF",
+    "overall_intensity": "contemplative"
+  },
+  "duration_seconds": 100,
+  "slide_count": 10,
+  "presentation": {
+    "presentation_title": "The Ship of Theseus",
+    "total_duration_seconds": 100,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The Ship of Theseus",
+        "subtitle": "Plutarch, ~75 AD.",
+        "duration": 7
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "IF YOU REPLACE EVERY",
+        "big_text": "plank of a ship",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "Applied to companies: if every employee, every product line, and every strategy",
+          "Apple without Steve Jobs",
+          "Microsoft without Windows",
+          "Google without search",
+          "AI connection: If an AI model is retrained, fine-tuned, updated, and its"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Does This Break Your Brain?",
+        "big_text": "THINK.",
+        "body_text": "The truth is the opposite of what you'd expect.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "At what point does GPT-5 stop being \"GPT\" at all?",
+        "body_text": "Identity in tech has no clear boundaries.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "IDENTITY IN TECH HAS",
+        "body_text": "Identity in tech has no clear boundaries.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "At what point does GPT-5 stop being \"GPT\" at all?",
+        "body_text": "Identity in tech has no clear boundaries.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "APPLIED TO COMPANIES: IF",
+        "big_text": "every employee, every product",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "A Closer Look",
+        "quote_text": "Apple without Steve Jobs.",
+        "body_text": "Let that sink in.",
+        "duration": 10
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE SHIP OF THESEUS",
+        "follow_up_texts": [
+          "Identity isn't in the parts — it's in the pattern. Companies, products, and people change every component. What persists",
+          "Takeaway: Identity isn't in the parts — it's in the pattern.",
+          "Companies, products, and people change every component."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

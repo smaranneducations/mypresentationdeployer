@@ -1,0 +1,142 @@
+{
+  "theme": "technology",
+  "design": {
+    "color_bg_primary": "#050510",
+    "color_accent_1": "#00EEFF",
+    "color_accent_2": "#00FF88",
+    "color_accent_3": "#4488FF",
+    "color_accent_4": "#AA55FF",
+    "gradients": [
+      "linear-gradient(135deg, #050515 0%, #0a1025 100%)",
+      "linear-gradient(135deg, #000a10 0%, #0a2030 50%, #051520 100%)",
+      "linear-gradient(135deg, #050510 0%, #0a0a20 100%)",
+      "linear-gradient(135deg, #000510 0%, #0a1530 100%)"
+    ],
+    "shape_types": [
+      "square",
+      "square",
+      "triangle"
+    ],
+    "shape_count_per_slide": 3,
+    "shape_opacity": 0.3,
+    "shape_border_width": 3,
+    "shape_size_range": [
+      60,
+      100
+    ],
+    "shape_animations": [
+      "rotate",
+      "float",
+      "rotate"
+    ],
+    "shape_anim_speed": [
+      3.0,
+      4.0,
+      2.5
+    ],
+    "text_entry_animations": [
+      "slideFromLeft",
+      "slideFromRight",
+      "slideFromBottom",
+      "slideFromTop"
+    ],
+    "text_special_effects": [
+      "flicker"
+    ],
+    "text_anim_speed": 0.6,
+    "font_weight_title": 900,
+    "font_weight_body": 600,
+    "letter_spacing": "0.08em",
+    "text_transform": "none",
+    "quote_border_width": 6,
+    "transition_speed": 0.4,
+    "progress_bar_color": "#00EEFF",
+    "overall_intensity": "sharp"
+  },
+  "duration_seconds": 101,
+  "slide_count": 10,
+  "presentation": {
+    "presentation_title": "The Sagan Standard",
+    "total_duration_seconds": 101,
+    "slides": [
+      {
+        "slide_type": "title",
+        "heading": "The Sagan Standard",
+        "subtitle": "\"Extraordinary claims require extraordinary evidence.\" Someone says they have a 10x marketing...",
+        "duration": 7
+      },
+      {
+        "slide_type": "quote",
+        "heading": "In Their Words",
+        "quote_text": "Extraordinary claims require extraordinary evidence.",
+        "body_text": "Show extraordinary proof.",
+        "duration": 11
+      },
+      {
+        "slide_type": "statement",
+        "heading": "The Key Fact",
+        "emphasis_text": "\"EXTRAORDINARY CLAIMS REQUIRE EXTRAORDIN",
+        "big_text": "evidence.\" Someone says they",
+        "duration": 9
+      },
+      {
+        "slide_type": "list",
+        "heading": "Key Facts",
+        "list_items": [
+          "Show extraordinary proof",
+          "A startup claims 1000% ROI?",
+          "Show extraordinary data",
+          "The bigger the claim, the higher the evidence bar",
+          "Ordinary evidence for extraordinary claims is not enough"
+        ],
+        "duration": 14
+      },
+      {
+        "slide_type": "question",
+        "heading": "Can You Cut Through The Noise?",
+        "big_text": "SHARP.",
+        "body_text": "One mental tool. Infinite clarity.",
+        "duration": 9
+      },
+      {
+        "slide_type": "insight",
+        "heading": "The Deeper Insight",
+        "quote_text": "AI connection: \"AI achieves superhuman performance\" is an extraordinary claim that often comes with ordinary benchmarks.",
+        "body_text": "A model beating a test doesn't mean it beats a human in real-world conditions.",
+        "duration": 10
+      },
+      {
+        "slide_type": "big_reveal",
+        "heading": "The Real Impact",
+        "emphasis_text": "DEMAND EXTRAORDINARY EVIDENCE FOR",
+        "body_text": "Demand extraordinary evidence for extraordinary AI claims.",
+        "duration": 9
+      },
+      {
+        "slide_type": "principle",
+        "heading": "The Lesson",
+        "quote_text": "AI connection: \"AI achieves superhuman performance\" is an extraordinary claim that often comes with ordinary benchmarks.",
+        "body_text": "A model beating a test doesn't mean it beats a human in real-world conditions.",
+        "duration": 10
+      },
+      {
+        "slide_type": "statement",
+        "heading": "Consider This",
+        "emphasis_text": "SHOW EXTRAORDINARY PROOF.",
+        "big_text": "Look again.",
+        "duration": 9
+      },
+      {
+        "slide_type": "closing",
+        "heading": "The Takeaway",
+        "emphasis_text": "THE SAGAN STANDARD",
+        "follow_up_texts": [
+          "Scale your skepticism to match the size of the claim. Small claims need basic evidence. Revolutionary claims need revolu",
+          "Small claims need basic evidence.",
+          "Revolutionary claims need revolutionary proof."
+        ],
+        "duration": 13
+      }
+    ]
+  }
+}

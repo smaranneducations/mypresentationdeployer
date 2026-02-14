@@ -1,0 +1,5 @@
+The Feynman Technique — Richard Feynman, Nobel physicist.
+Explain a concept in plain language as if teaching a beginner; find gaps, simplify, repeat.
+Where it excels: True understanding. If you can't explain it simply, you don't understand it.
+Weakness: Time-intensive; not every topic needs deep understanding. Some things are "use the API" level.
+Use when mastery matters (exams, teaching, critical decisions). Skip for surface-level familiarity.
